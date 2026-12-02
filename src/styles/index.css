@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --c-canvas: 244 244 241;
+  --c-surface: 255 255 255;
+  --c-surface-2: 247 247 244;
+  --c-line: 229 228 222;
+  --c-track: 236 235 230;
+  --c-ink: 30 32 56;
+  --c-subtle: 104 106 124;
+  --c-brand: 85 38 26;
+  --c-brand-ink: 255 255 255;
+  --c-brand-soft: 245 236 232;
+  --c-danger: 192 50 43;
+  --c-ok: 22 122 76;
+  --c-warn: 151 90 0;
+  --c-info: 54 84 196;
+  --c-ser2: 224 121 79;
+  --c-ser3: 46 156 134;
+  --c-locker: 85 38 26;
+  --c-brass: 196 154 60;
+  color-scheme: light;
+}
+
+/* Phase 10a: the Hedix Shopier identity (navy ink, the logo's chestnut brown) is in :root for
+   admin and store alike; the storefront only swaps to a white page. */
+.store-theme {
+  --c-canvas: 255 255 255;
+  --c-surface-2: 244 243 241;
+  --c-line: 230 228 225;
+  --c-track: 236 234 231;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-canvas font-sans text-ink antialiased;
+}
+
+html[dir='rtl'] * {
+  letter-spacing: normal;
+}
+
+.ltr-text {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: start;
+}
+
+.ltr-text.font-mono {
+  white-space: nowrap;
+}

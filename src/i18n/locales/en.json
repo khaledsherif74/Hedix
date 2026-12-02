@@ -1,0 +1,2175 @@
+{
+  "common": {
+    "appName": "Hedix",
+    "adminConsole": "Admin Console",
+    "loading": "Loading…",
+    "retry": "Try again",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "create": "Create",
+    "edit": "Edit",
+    "search": "Search",
+    "all": "All",
+    "active": "Active",
+    "inactive": "Inactive",
+    "logout": "Sign out",
+    "language": "Language",
+    "menu": "Menu",
+    "submenu": "Sections",
+    "previous": "Previous",
+    "next": "Next",
+    "showing": "{{from}}–{{to}} of {{total}}",
+    "remove": "Remove",
+    "readOnly": "You have read-only access.",
+    "status": "Status",
+    "delete": "Delete",
+    "select": "Select…",
+    "allCountries": "All countries",
+    "wholeCountry": "Whole country",
+    "never": "Never",
+    "noChanges": "No changes to save.",
+    "optional": "optional",
+    "back": "Back"
+  },
+  "auth": {
+    "title": "Sign in",
+    "subtitle": "Use your Hedix account to continue.",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "invalidCredentials": "Invalid email or password.",
+    "emailRequired": "Enter your email.",
+    "passwordRequired": "Enter your password."
+  },
+  "nav": {
+    "overview": "Overview",
+    "groups": {
+      "business": "Business",
+      "system": "System",
+      "catalog": "Catalog",
+      "inventory": "Inventory",
+      "machines": "Machines",
+      "commerce": "Commerce"
+    },
+    "countries": "Countries",
+    "partners": "Partners",
+    "locations": "Locations",
+    "users": "Users",
+    "roles": "Roles",
+    "audit": "Audit Logs",
+    "settings": "Settings",
+    "products": "Products",
+    "categories": "Categories",
+    "priceBooks": "Price Books",
+    "stock": "Stock",
+    "units": "Units",
+    "receive": "Receive Stock",
+    "movements": "Movements",
+    "warehouses": "Warehouses",
+    "machines": "Machines",
+    "refill": "Refill",
+    "tabs": {
+      "overview": "Overview",
+      "business": "Business",
+      "machineOps": "Machine Ops",
+      "system": "System",
+      "commerce": "Commerce"
+    },
+    "orders": "Orders",
+    "wallets": "Wallets",
+    "operations": "Operations Center",
+    "reports": "Reports",
+    "promotions": "Promotions",
+    "notifications": "Notifications",
+    "finance": "Finance"
+  },
+  "overview": {
+    "welcome": "Welcome, {{name}}",
+    "subtitle": "Your access in this console.",
+    "role": "Role",
+    "access": "Data access",
+    "global": "All countries",
+    "scoped": "{{count}} assigned scope(s)",
+    "permissions": "Permissions"
+  },
+  "noAccess": {
+    "title": "No admin access",
+    "message": "Your account does not have access to the admin console. Contact an administrator if this is a mistake."
+  },
+  "forbidden": {
+    "title": "Not allowed",
+    "message": "You do not have permission to view this page."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "back": "Back to the console"
+  },
+  "errors": {
+    "NETWORK_ERROR": "Cannot reach the server. Check your connection and try again.",
+    "UNAUTHORIZED": "Your session has expired. Please sign in again.",
+    "FORBIDDEN": "You do not have permission to do this.",
+    "NOT_FOUND": "This item was not found.",
+    "CONFLICT": "This conflicts with an existing record.",
+    "VALIDATION_ERROR": "Please check the highlighted fields.",
+    "RATE_LIMITED": "Too many attempts. Wait a moment and try again.",
+    "INTERNAL_ERROR": "Something went wrong on our side. Try again.",
+    "SERVICE_UNAVAILABLE": "The service is temporarily unavailable.",
+    "UNKNOWN": "Something went wrong. Try again."
+  },
+  "countries": {
+    "title": "Countries",
+    "subtitle": "Countries and their currencies.",
+    "new": "New country",
+    "searchPlaceholder": "Search by name or code",
+    "status": "Status",
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "currencies": "Currencies",
+      "status": "Status",
+      "updated": "Updated"
+    },
+    "empty": {
+      "title": "No countries found",
+      "hint": "Try a different search or filter."
+    },
+    "drawer": {
+      "createTitle": "New country",
+      "editTitle": "Country {{code}}",
+      "details": "Details",
+      "currencies": "Currencies",
+      "addCurrency": "Add currency",
+      "currencyCode": "Currency code",
+      "exponent": "Decimals",
+      "default": "Default",
+      "saveCurrencies": "Save currencies",
+      "globalOnly": "Only global administrators can change countries."
+    },
+    "fields": {
+      "code": "Country code (ISO-2)",
+      "name": "Name",
+      "isActive": "Active"
+    },
+    "errors": {
+      "codeFormat": "Use exactly 2 letters.",
+      "nameRequired": "Enter a name.",
+      "currencyCodeFormat": "Use exactly 3 letters.",
+      "exponentRange": "Use a whole number from 0 to 4.",
+      "duplicateCurrency": "Each currency can be listed once.",
+      "oneDefault": "Choose exactly one default currency."
+    },
+    "toasts": {
+      "created": "Country created.",
+      "updated": "Country updated.",
+      "currenciesSaved": "Currencies saved."
+    }
+  },
+  "partners": {
+    "title": "Partners",
+    "subtitle": "Hotels and partner organisations hosting machines.",
+    "new": "New partner",
+    "searchPlaceholder": "Search by name or code",
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "country": "Country",
+      "contact": "Contact",
+      "status": "Status",
+      "updated": "Updated"
+    },
+    "empty": {
+      "title": "No partners found",
+      "hint": "Try a different search or filter."
+    },
+    "drawer": {
+      "createTitle": "New partner",
+      "editTitle": "Partner {{code}}"
+    },
+    "fields": {
+      "code": "Partner code",
+      "name": "Name",
+      "country": "Country",
+      "contactName": "Contact name",
+      "contactEmail": "Contact email",
+      "contactPhone": "Contact phone",
+      "isActive": "Active"
+    },
+    "errors": {
+      "codeFormat": "Use 2 to 32 letters, digits or dashes.",
+      "nameRequired": "Enter a name.",
+      "countryRequired": "Choose a country.",
+      "emailFormat": "Enter a valid email address."
+    },
+    "toasts": {
+      "created": "Partner created.",
+      "updated": "Partner updated."
+    }
+  },
+  "locations": {
+    "title": "Locations",
+    "subtitle": "Places where machines are installed.",
+    "new": "New location",
+    "searchPlaceholder": "Search by name, code or city",
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "country": "Country",
+      "partner": "Partner",
+      "city": "City",
+      "timezone": "Time zone",
+      "status": "Status"
+    },
+    "empty": {
+      "title": "No locations found",
+      "hint": "Try a different search or filter."
+    },
+    "drawer": {
+      "createTitle": "New location",
+      "editTitle": "Location {{code}}"
+    },
+    "fields": {
+      "code": "Location code",
+      "name": "Name",
+      "country": "Country",
+      "partner": "Partner",
+      "noPartner": "No partner",
+      "address": "Address",
+      "city": "City",
+      "timezone": "Time zone (IANA)",
+      "timezoneHint": "For example Africa/Cairo, Europe/Istanbul, Asia/Beirut.",
+      "isActive": "Active"
+    },
+    "errors": {
+      "codeFormat": "Use 2 to 32 letters, digits or dashes.",
+      "nameRequired": "Enter a name.",
+      "countryRequired": "Choose a country.",
+      "timezoneInvalid": "Enter a valid IANA time zone."
+    },
+    "toasts": {
+      "created": "Location created.",
+      "updated": "Location updated."
+    }
+  },
+  "users": {
+    "title": "Users",
+    "subtitle": "Accounts, roles and the countries or locations each user can see.",
+    "new": "New user",
+    "searchPlaceholder": "Search by name or email",
+    "allRoles": "All roles",
+    "columns": {
+      "name": "User",
+      "role": "Role",
+      "access": "Access",
+      "status": "Status",
+      "lastLogin": "Last sign-in"
+    },
+    "access": {
+      "global": "All countries",
+      "scopes": "{{count}} scope(s)"
+    },
+    "empty": {
+      "title": "No users found",
+      "hint": "Try a different search or filter."
+    },
+    "drawer": {
+      "createTitle": "New user",
+      "editTitle": "{{name}}",
+      "account": "Account",
+      "access": "Access",
+      "scopes": "Countries and locations",
+      "addScope": "Add scope",
+      "globalAccess": "This role has access to all countries.",
+      "passwordHint": "At least 12 characters.",
+      "selfNote": "You cannot change your own role, status or scope.",
+      "resetTitle": "Reset password",
+      "resetHint": "Sets a new password and signs the user out everywhere.",
+      "resetPassword": "Reset password"
+    },
+    "fields": {
+      "email": "Email",
+      "fullName": "Full name",
+      "locale": "Language",
+      "role": "Role",
+      "password": "Password",
+      "newPassword": "New password",
+      "isActive": "Active",
+      "country": "Country",
+      "location": "Location"
+    },
+    "locales": {
+      "en": "English",
+      "ar": "Arabic",
+      "tr": "Turkish"
+    },
+    "errors": {
+      "emailFormat": "Enter a valid email address.",
+      "nameRequired": "Enter a name.",
+      "passwordShort": "Use at least 12 characters.",
+      "passwordLong": "Password is too long (72 bytes maximum).",
+      "roleRequired": "Choose a role.",
+      "scopeRequired": "Add at least one country or location.",
+      "scopeCountry": "Choose a country for every scope."
+    },
+    "toasts": {
+      "created": "User created.",
+      "updated": "User updated.",
+      "passwordReset": "Password reset. The user was signed out."
+    }
+  },
+  "roles": {
+    "title": "Roles",
+    "subtitle": "Roles and the permissions they grant.",
+    "new": "New role",
+    "columns": {
+      "name": "Name",
+      "code": "Code",
+      "type": "Type",
+      "permissions": "Permissions",
+      "users": "Users"
+    },
+    "types": {
+      "global": "Global",
+      "system": "System",
+      "custom": "Custom"
+    },
+    "empty": {
+      "title": "No roles found",
+      "hint": "Roles are created by administrators."
+    },
+    "drawer": {
+      "createTitle": "New role",
+      "editTitle": "Role {{name}}",
+      "permissions": "Permissions",
+      "globalNote": "Global roles cannot be edited.",
+      "selfNote": "You cannot edit your own role.",
+      "heldNote": "You can only edit roles whose permissions you all hold."
+    },
+    "fields": {
+      "code": "Role code",
+      "name": "Name"
+    },
+    "resources": {
+      "countries": "Countries",
+      "partners": "Partners",
+      "locations": "Locations",
+      "users": "Users",
+      "roles": "Roles",
+      "settings": "Settings",
+      "audit": "Audit logs",
+      "products": "Products",
+      "pricebooks": "Price books",
+      "inventory": "Inventory"
+    },
+    "actions": {
+      "read": "View",
+      "write": "Edit"
+    },
+    "errors": {
+      "codeFormat": "Start with a letter; use 3 to 40 letters, digits or underscores.",
+      "nameRequired": "Enter a name."
+    },
+    "delete": {
+      "title": "Delete role",
+      "message": "Delete the role {{name}}? This cannot be undone."
+    },
+    "toasts": {
+      "created": "Role created.",
+      "updated": "Role updated.",
+      "deleted": "Role deleted."
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "System-wide settings. Changes are recorded in the audit log.",
+    "empty": "No settings available.",
+    "default": "Default: {{value}}",
+    "updated": "updated {{when}}",
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "errors": {
+      "integerRequired": "Enter a whole number."
+    },
+    "toasts": {
+      "saved": "Setting saved."
+    },
+    "items": {
+      "reservation_grace_minutes": {
+        "label": "Reservation grace period (minutes)",
+        "description": "Minutes after the pickup time before a reservation expires."
+      },
+      "reservation_max_days_ahead": {
+        "label": "Booking window (days ahead)",
+        "description": "How many days ahead a customer can book a pickup time."
+      },
+      "reservation_min_lead_minutes": {
+        "label": "Minimum booking notice (minutes)",
+        "description": "Minimum minutes between booking and the pickup time; sooner means buy now."
+      },
+      "checkout_hold_minutes": {
+        "label": "Payment hold time (minutes)",
+        "description": "Minutes a unit stays held for a buyer while they pay."
+      },
+      "ops_undispensed_minutes": {
+        "label": "Not-opened alert after (minutes)",
+        "description": "Operations Center: minutes after payment before a paid instant order that was not opened is flagged."
+      },
+      "ops_expiring_soon_minutes": {
+        "label": "Expiring reservation alert (minutes)",
+        "description": "Operations Center: flag reservations whose pickup window ends within this many minutes."
+      },
+      "wallet_topup_enabled": {
+        "label": "Wallet top-up by card",
+        "description": "Allow customers to add money to their wallet by card (off until the legal review per country)."
+      }
+    }
+  },
+  "audit": {
+    "title": "Audit log",
+    "subtitle": "Who changed what, and when. Entries cannot be edited or deleted.",
+    "system": "System",
+    "filters": {
+      "entityType": "Type",
+      "allTypes": "All types",
+      "action": "Action, e.g. location.update",
+      "country": "Country",
+      "from": "From",
+      "to": "To"
+    },
+    "columns": {
+      "time": "Time",
+      "actor": "Actor",
+      "action": "Action",
+      "entity": "Entity",
+      "country": "Country"
+    },
+    "empty": {
+      "title": "No audit entries",
+      "hint": "Try a wider date range or fewer filters."
+    },
+    "drawer": {
+      "ip": "IP address",
+      "requestId": "Request ID",
+      "changes": "Changes",
+      "before": "Before",
+      "after": "After"
+    },
+    "entityTypes": {
+      "country": "Country",
+      "partner": "Partner",
+      "location": "Location",
+      "user": "User",
+      "role": "Role",
+      "setting": "Setting"
+    }
+  },
+  "categories": {
+    "title": "Categories",
+    "subtitle": "Product categories. Names exist in English, Arabic and Turkish.",
+    "new": "New category",
+    "empty": {
+      "title": "No categories yet",
+      "hint": "Create the first category."
+    },
+    "drawer": {
+      "createTitle": "New category",
+      "editTitle": "Edit category",
+      "names": "Names"
+    },
+    "fields": {
+      "parent": "Parent category",
+      "noParent": "No parent (top level)",
+      "sortOrder": "Sort order",
+      "isActive": "Active"
+    },
+    "errors": {
+      "nameRequired": "Enter the English name.",
+      "sortOrder": "Use a whole number, 0 or more."
+    },
+    "toasts": {
+      "created": "Category created.",
+      "updated": "Category updated."
+    }
+  },
+  "products": {
+    "title": "Products",
+    "subtitle": "The global catalog: products, variants, translations and images.",
+    "new": "New product",
+    "searchPlaceholder": "Search by name, SKU or code",
+    "allCategories": "All categories",
+    "statuses": {
+      "DRAFT": "Draft",
+      "ACTIVE": "Active",
+      "ARCHIVED": "Archived"
+    },
+    "columns": {
+      "product": "Product",
+      "category": "Category",
+      "variants": "Variants",
+      "status": "Status"
+    },
+    "empty": {
+      "title": "No products found",
+      "hint": "Try a different search or filter."
+    },
+    "create": {
+      "title": "New product",
+      "firstVariant": "First variant"
+    },
+    "detail": {
+      "back": "Back to products",
+      "details": "Details",
+      "translations": "Names and descriptions",
+      "variants": "Variants",
+      "images": "Images"
+    },
+    "fields": {
+      "name": "Name",
+      "description": "Description",
+      "category": "Category",
+      "noCategory": "No category",
+      "brand": "Brand",
+      "status": "Status",
+      "sku": "SKU",
+      "skuHint": "Letters, digits, dot, dash or underscore. Cannot be changed later.",
+      "attributes": "Attributes",
+      "attributesHint": "One per line, for example size=500ml",
+      "sortOrder": "Sort order",
+      "variantActive": "Variant is active"
+    },
+    "errors": {
+      "nameRequired": "Enter the English name.",
+      "skuFormat": "Use 2 to 64 letters, digits, dots, dashes or underscores.",
+      "attributesFormat": "Use one key=value per line (key up to 40, value up to 100 characters).",
+      "attributesDuplicate": "Each attribute key can appear once.",
+      "attributesTooMany": "At most 10 attributes.",
+      "sortOrder": "Use a whole number, 0 or more."
+    },
+    "variants": {
+      "add": "Add variant",
+      "addTitle": "New variant",
+      "skuLocked": "The SKU cannot be changed."
+    },
+    "toasts": {
+      "created": "Product created.",
+      "updated": "Product updated.",
+      "variantAdded": "Variant added.",
+      "variantUpdated": "Variant updated.",
+      "imageAdded": "Image uploaded.",
+      "imageUpdated": "Image updated.",
+      "imageRemoved": "Image removed."
+    },
+    "images": {
+      "empty": "No images yet.",
+      "primary": "Primary",
+      "makePrimary": "Make primary",
+      "remove": "Remove",
+      "removeTitle": "Remove image",
+      "removeMessage": "Remove this image from the product?",
+      "choose": "Choose an image",
+      "assignVariant": "Variant",
+      "allVariants": "All variants",
+      "setPrimary": "Set as primary",
+      "upload": "Upload",
+      "hint": "JPEG, PNG or WebP, up to 2 MB, at most 10 images.",
+      "errors": {
+        "file": "Choose an image first.",
+        "type": "Only JPEG, PNG or WebP images are accepted.",
+        "size": "The image is larger than 2 MB."
+      }
+    }
+  },
+  "priceBooks": {
+    "title": "Price books",
+    "subtitle": "Prices per country and currency. One active price book per country and currency.",
+    "new": "New price book",
+    "columns": {
+      "name": "Name",
+      "country": "Country",
+      "currency": "Currency",
+      "prices": "Prices",
+      "status": "Status"
+    },
+    "empty": {
+      "title": "No price books found",
+      "hint": "Create a price book to price products in a country."
+    },
+    "drawer": {
+      "createTitle": "New price book"
+    },
+    "fields": {
+      "country": "Country",
+      "currency": "Currency",
+      "name": "Name",
+      "isActive": "Active"
+    },
+    "errors": {
+      "countryRequired": "Choose a country.",
+      "currencyRequired": "Choose a currency.",
+      "nameRequired": "Enter a name.",
+      "amount": "Enter an amount such as 125.50 (within the currency's decimals)."
+    },
+    "toasts": {
+      "created": "Price book created.",
+      "updated": "Price book updated.",
+      "pricesSaved": "Prices saved.",
+      "priceRemoved": "Price removed."
+    },
+    "detail": {
+      "back": "Back to price books",
+      "settings": "Settings",
+      "prices": "Prices",
+      "searchPlaceholder": "Search by SKU or product",
+      "sku": "SKU",
+      "product": "Product",
+      "amount": "Amount",
+      "saveChanges": "Save changes ({{count}})",
+      "noPrices": "No prices yet.",
+      "addTitle": "Add prices",
+      "addHint": "Find products and enter a price in {{currency}} for each variant.",
+      "productSearch": "Search products",
+      "addToBook": "Add to price book",
+      "remove": "Remove price",
+      "removeTitle": "Remove price",
+      "removeMessage": "Remove the price of {{sku}}? The variant becomes unavailable in this country."
+    }
+  },
+  "warehouses": {
+    "title": "Warehouses",
+    "subtitle": "Where stock is received and held, per country.",
+    "new": "New warehouse",
+    "searchPlaceholder": "Search by name or code",
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "country": "Country",
+      "address": "Address",
+      "status": "Status"
+    },
+    "empty": {
+      "title": "No warehouses found",
+      "hint": "Create a warehouse to receive stock."
+    },
+    "drawer": {
+      "createTitle": "New warehouse",
+      "editTitle": "Warehouse {{code}}"
+    },
+    "fields": {
+      "code": "Warehouse code",
+      "name": "Name",
+      "country": "Country",
+      "address": "Address",
+      "isActive": "Active"
+    },
+    "errors": {
+      "codeFormat": "Use 2 to 32 letters, digits or dashes.",
+      "countryRequired": "Choose a country.",
+      "nameRequired": "Enter a name."
+    },
+    "toasts": {
+      "created": "Warehouse created.",
+      "updated": "Warehouse updated."
+    }
+  },
+  "inventory": {
+    "allWarehouses": "All warehouses",
+    "allStatuses": "All statuses",
+    "statuses": {
+      "IN_WAREHOUSE": "In warehouse",
+      "IN_SLOT": "In machine slot",
+      "HELD": "Held",
+      "RESERVED": "Reserved",
+      "SOLD": "Sold",
+      "DAMAGED": "Damaged",
+      "LOST": "Lost"
+    },
+    "types": {
+      "RECEIVED": "Received",
+      "TRANSFERRED": "Transfer",
+      "DAMAGED": "Mark damaged",
+      "LOST": "Mark lost",
+      "FOUND": "Mark found",
+      "RESTORED": "Restore to stock"
+    },
+    "errors": {
+      "type": "Choose an action.",
+      "warehouseRequired": "Choose a warehouse.",
+      "reasonRequired": "Enter a reason.",
+      "variantRequired": "Choose a product variant.",
+      "quantity": "Enter a whole number from 1 to 500.",
+      "batchRef": "Use up to 40 letters, digits, dots, dashes or underscores."
+    },
+    "toasts": {
+      "moved": "{{count}} unit(s) updated.",
+      "received": "{{count}} unit(s) received."
+    },
+    "movement": {
+      "allOrNothing": "The action is applied to all selected units or to none.",
+      "destination": "Destination warehouse",
+      "reason": "Reason",
+      "problems": "These units cannot be changed:",
+      "apply": "Apply"
+    },
+    "stock": {
+      "title": "Stock",
+      "subtitle": "Units by warehouse, product and status.",
+      "count": "Units",
+      "empty": {
+        "title": "No stock yet",
+        "hint": "Receive stock into a warehouse to see it here."
+      }
+    },
+    "units": {
+      "title": "Units",
+      "subtitle": "Every physical item has its own QR code.",
+      "scan": "Scan or type a unit code",
+      "scanPlaceholder": "Scan a label or type the code",
+      "lookup": "Look up",
+      "notFound": "No unit found for that code.",
+      "searchPlaceholder": "Search by unit code, public code or SKU",
+      "status": "Status",
+      "product": "Product",
+      "warehouse": "Warehouse",
+      "code": "Unit",
+      "publicCode": "Public code",
+      "batch": "Batch",
+      "received": "Received",
+      "history": "History",
+      "selectPage": "Select all on this page",
+      "selection": "Selection",
+      "selected": "{{count}} selected",
+      "printLabels": "Print labels",
+      "clearSelection": "Clear",
+      "mixedSelection": "No single action fits all selected units.",
+      "empty": {
+        "title": "No units found",
+        "hint": "Try a different search or filter."
+      }
+    },
+    "receive": {
+      "title": "Receive stock",
+      "subtitle": "Create units for a delivery. Each unit gets its own code and QR label.",
+      "product": "Product variant",
+      "searchProduct": "Search products by name or SKU",
+      "change": "Change",
+      "quantity": "Quantity",
+      "batchRef": "Batch reference",
+      "batchHint": "Optional. Leave empty to generate one.",
+      "submit": "Receive",
+      "doneTitle": "Stock received",
+      "first": "First unit",
+      "last": "Last unit",
+      "openSheet": "Open QR sheet",
+      "again": "Receive more"
+    },
+    "movements": {
+      "title": "Movements",
+      "subtitle": "The permanent history of every stock change.",
+      "filters": {
+        "type": "Type",
+        "allTypes": "All types",
+        "from": "From",
+        "to": "To"
+      },
+      "columns": {
+        "time": "Time",
+        "unit": "Unit",
+        "type": "Type",
+        "change": "Change",
+        "reason": "Reason",
+        "actor": "By"
+      },
+      "empty": {
+        "title": "No movements found",
+        "hint": "Try a wider date range or fewer filters."
+      }
+    },
+    "qr": {
+      "title": "QR labels",
+      "back": "Back to units",
+      "print": "Print",
+      "count": "{{count}} label(s)",
+      "help": "Print on adhesive sheets. Each label shows the code and the QR.",
+      "noFilter": "Choose a batch or select units first."
+    }
+  },
+  "machines": {
+    "title": "Machines",
+    "subtitle": "Vending machines, their controllers, slots and wiring.",
+    "new": "New machine",
+    "searchPlaceholder": "Search by code or name",
+    "empty": {
+      "title": "No machines yet",
+      "hint": "Create a machine, then add its controller, slots and mapping."
+    },
+    "columns": {
+      "code": "Code",
+      "name": "Name",
+      "location": "Location",
+      "status": "Status",
+      "connectivity": "Connection",
+      "slots": "Slots"
+    },
+    "filters": {
+      "allStatuses": "All statuses",
+      "allConnectivity": "All connections",
+      "allLocations": "All locations"
+    },
+    "status": {
+      "DRAFT": "Draft",
+      "ACTIVE": "Active",
+      "MAINTENANCE": "Maintenance",
+      "RETIRED": "Retired"
+    },
+    "connectivity": {
+      "UNKNOWN": "Unknown",
+      "ONLINE": "Online",
+      "OFFLINE": "Offline"
+    },
+    "slotStatus": {
+      "AVAILABLE": "Available",
+      "FAULTED": "Faulted",
+      "DISABLED": "Disabled"
+    },
+    "drawer": {
+      "createTitle": "New machine",
+      "editTitle": "Machine {{code}}"
+    },
+    "fields": {
+      "code": "Code",
+      "name": "Name",
+      "location": "Location",
+      "notes": "Notes"
+    },
+    "hints": {
+      "code": "Two letters, a dash and 3 to 6 digits, for example EG-001. Chosen once, never changes.",
+      "codeWithCountry": "Must start with {{prefix}} and 3 to 6 digits. Chosen once, never changes."
+    },
+    "errors": {
+      "codeFormat": "Use two letters, a dash and 3 to 6 digits (EG-001)",
+      "codePrefix": "The code must start with the location's country code",
+      "nameRequired": "Enter a name",
+      "locationRequired": "Choose a location",
+      "reasonRequired": "Enter a reason",
+      "deviceCode": "Use letters, digits, - or _ (up to 32 characters)",
+      "countRange": "Enter a number from 1 to 200",
+      "columnsRange": "Enter a number from 1 to 50",
+      "deviceRequired": "Choose a controller",
+      "channelRequired": "Enter an output channel",
+      "channelFormat": "Use letters, digits, - or _ (up to 32 characters)",
+      "kindFormat": "Use 2 to 32 letters, digits or _ , starting with a letter",
+      "duplicateOutput": "This output is already used by another slot",
+      "positionPair": "Row and column must both be filled, or both empty",
+      "positionRange": "Row and column must be between 0 and 999"
+    },
+    "toasts": {
+      "created": "Machine created",
+      "updated": "Machine updated",
+      "deviceAdded": "Controller added",
+      "deviceUpdated": "Controller updated",
+      "slotsAdded": "Slots added",
+      "slotUpdated": "Slot updated",
+      "sensorAdded": "Sensor added",
+      "sensorUpdated": "Sensor updated",
+      "mappingSaved": "Mapping saved",
+      "mappingUnchanged": "Nothing to change: the mapping is the same",
+      "commissioned": "Machine commissioned and active",
+      "statusChanged": "Machine status changed"
+    },
+    "reason": {
+      "label": "Reason"
+    },
+    "secret": {
+      "title": "Secret for {{code}}",
+      "warning": "This secret is shown once and cannot be recovered. Copy it into the controller now. If you lose it, issue a new one.",
+      "copy": "Copy",
+      "deviceId": "Device ID",
+      "secret": "Secret",
+      "done": "I have copied it"
+    },
+    "devices": {
+      "title": "Controllers",
+      "help": "Each controller connects to the server with its device ID and secret.",
+      "empty": "No controllers yet",
+      "secretIssued": "Secret issued {{date}}",
+      "noSecret": "No secret yet",
+      "lastSeen": "Last seen {{date}}",
+      "neverSeen": "Never connected",
+      "rotate": "Rotate secret",
+      "issue": "Issue secret",
+      "activate": "Activate",
+      "deactivate": "Deactivate",
+      "code": "Controller code",
+      "add": "Add controller",
+      "rotateTitle": "Rotate the secret of {{code}}?",
+      "rotateMessage": "The old secret stops working and the controller is disconnected until it uses the new one."
+    },
+    "slots": {
+      "title": "Slots",
+      "add": "Add slots",
+      "addTitle": "Add slots",
+      "addHelp": "Creates numbered slots (BOX-01, BOX-02 ...). With columns, they are placed on a grid.",
+      "count": "Number of slots",
+      "columns": "Columns",
+      "columnsHint": "Optional. Leave empty to add slots without a grid position.",
+      "addConfirm": "Add",
+      "editTitle": "Slot {{code}}",
+      "publicCode": "Public code",
+      "actuator": "Output",
+      "unmapped": "Not mapped",
+      "mapped": "Mapped",
+      "status": "Status",
+      "row": "Row",
+      "col": "Column",
+      "empty": "No slots yet",
+      "emptyHint": "Add slots to start the setup.",
+      "unplaced": "Not on the grid",
+      "code": "Slot",
+      "position": "Position"
+    },
+    "sensors": {
+      "title": "Sensors",
+      "help": "Sensors report back to a controller channel. A sensor can belong to one slot or to the whole machine.",
+      "empty": "No sensors yet",
+      "machineLevel": "Whole machine",
+      "device": "Controller",
+      "slot": "Slot",
+      "kind": "Kind",
+      "channel": "Channel",
+      "add": "Add sensor"
+    },
+    "mapping": {
+      "title": "Slot to output mapping",
+      "help": "Choose which controller output opens each slot. Saving replaces the whole mapping and keeps the history.",
+      "noSlots": "Add slots first",
+      "slot": "Slot",
+      "device": "Controller",
+      "output": "Output",
+      "none": "Not mapped",
+      "save": "Save mapping",
+      "showHistory": "Show history",
+      "hideHistory": "Hide history",
+      "historyEmpty": "No mapping history yet",
+      "from": "From",
+      "to": "To",
+      "current": "Current"
+    },
+    "events": {
+      "title": "Events",
+      "empty": "No events yet",
+      "emptyHint": "Events from the controller and the server appear here.",
+      "time": "Time",
+      "type": "Event",
+      "source": "Source",
+      "command": "Command",
+      "slot": "Slot",
+      "details": "Details",
+      "allTypes": "All events",
+      "allSources": "All sources",
+      "types": {
+        "COMMAND_RECEIVED": "Command received",
+        "RELEASE_STARTED": "Release started",
+        "LOCK_RELEASED": "Lock released",
+        "PRODUCT_DETECTED_AT_CHUTE": "Product at chute",
+        "RELEASE_CONFIRMED": "Release confirmed",
+        "RELEASE_FAILED": "Release failed",
+        "SENSOR_TIMEOUT": "Sensor timeout",
+        "ACTUATOR_ERROR": "Actuator error",
+        "DOOR_OPENED": "Door opened",
+        "POWER_RESTORED": "Power restored",
+        "MACHINE_ONLINE": "Machine online",
+        "MACHINE_OFFLINE": "Machine offline"
+      },
+      "sources": {
+        "DEVICE": "Controller",
+        "SERVER": "Server"
+      }
+    },
+    "actions": {
+      "MAINTENANCE": "Start maintenance",
+      "ACTIVE": "Back to active",
+      "RETIRED": "Retire"
+    },
+    "statusDialog": {
+      "MAINTENANCE": {
+        "title": "Start maintenance on {{code}}",
+        "message": "The machine stops selling while in maintenance. Its structure can be changed."
+      },
+      "ACTIVE": {
+        "title": "Return {{code}} to active",
+        "message": "The machine is checked again: every slot must be mapped to an active controller."
+      },
+      "RETIRED": {
+        "title": "Retire {{code}}",
+        "message": "A retired machine is frozen for good and its controllers are disconnected. This cannot be undone."
+      }
+    },
+    "commissioning": {
+      "title": "Setup checklist",
+      "help": "A new machine stays in draft until it is complete. Commissioning makes it active.",
+      "stepDevice": "Add and activate at least one controller",
+      "stepSlots": "Add slots",
+      "stepMapping": "Map every slot to a controller output",
+      "stepSecret": "Issue a secret for each controller",
+      "optional": "optional",
+      "run": "Commission machine",
+      "ready": "Ready to commission.",
+      "notReady": "Not ready yet.",
+      "needsRight": "You need the commission right to finish the setup."
+    },
+    "problems": {
+      "NO_ACTIVE_DEVICE": "The machine needs at least one active controller",
+      "NO_SLOTS": "The machine needs at least one slot",
+      "SLOT_UNMAPPED": "Slot {{slot}} has no output",
+      "SLOT_MULTIPLE_ACTUATORS": "Slot {{slot}} has more than one active output",
+      "ACTUATOR_DEVICE_INACTIVE": "Slot {{slot}} is mapped to an inactive controller"
+    },
+    "detail": {
+      "back": "Back to machines",
+      "labels": "QR labels",
+      "tabsLabel": "Machine sections",
+      "retiredLocked": "A retired machine can no longer be changed.",
+      "structureLocked": "The structure is locked while the machine is active. Start maintenance to change it.",
+      "tabs": {
+        "overview": "Overview",
+        "devices": "Controllers",
+        "slots": "Slots",
+        "sensors": "Sensors",
+        "mapping": "Mapping",
+        "events": "Events",
+        "contents": "Slot contents"
+      }
+    },
+    "overview": {
+      "location": "Location",
+      "country": "Country",
+      "publicCode": "Public code",
+      "commissionedAt": "Commissioned",
+      "lastHeartbeat": "Last heartbeat",
+      "summary": "Slots at a glance",
+      "counts": {
+        "slots": "Slots",
+        "available": "Available",
+        "faulted": "Faulted",
+        "disabled": "Disabled",
+        "mapped": "Mapped",
+        "unmapped": "Unmapped"
+      }
+    },
+    "labels": {
+      "back": "Back to machine",
+      "print": "Print",
+      "title": "QR labels",
+      "count": "{{count}} slot labels",
+      "help": "Scan to identify the machine or a slot. Print on adhesive sheets.",
+      "machine": "Machine",
+      "slot": "Slot"
+    }
+  },
+  "refill": {
+    "title": "Refill",
+    "subtitle": "Who loaded what, where and when: sessions, scans and refusals.",
+    "filters": {
+      "allStatuses": "All statuses",
+      "allMachines": "All machines",
+      "from": "From",
+      "to": "To"
+    },
+    "columns": {
+      "code": "Session",
+      "machine": "Machine",
+      "operator": "Operator",
+      "status": "Status",
+      "started": "Started",
+      "placed": "Loaded",
+      "rejected": "Refused"
+    },
+    "status": {
+      "OPEN": "Open",
+      "CLOSED": "Closed"
+    },
+    "empty": {
+      "title": "No refill sessions",
+      "hint": "Sessions appear here when staff start refilling a machine."
+    },
+    "detail": {
+      "back": "Back to sessions",
+      "operator": "Operator",
+      "started": "Started",
+      "closed": "Closed",
+      "note": "Note",
+      "summary": "Summary",
+      "rejections": "Why scans were refused",
+      "rejectionsNone": "Nothing was refused.",
+      "board": "Slots now",
+      "boardHelp": "What is in each slot of this machine right now, not only what this session loaded.",
+      "steps": "Steps",
+      "stepsEmpty": "No units were scanned.",
+      "scans": "Scan log",
+      "scansEmpty": "No scans yet."
+    },
+    "counts": {
+      "placed": "Loaded",
+      "cancelled": "Cancelled",
+      "open": "Still open",
+      "scans": "Scans",
+      "rejected": "Refused",
+      "mismatches": "Wrong slot or unit"
+    },
+    "itemStatus": {
+      "PENDING": "Waiting",
+      "TARGETED": "Slot chosen",
+      "PLACED": "Loaded",
+      "CANCELLED": "Cancelled"
+    },
+    "steps": {
+      "unit": "Unit",
+      "recommended": "Recommended slot",
+      "target": "Slot",
+      "status": "Status",
+      "time": "Time"
+    },
+    "scanKinds": {
+      "MACHINE": "Machine",
+      "UNIT": "Unit",
+      "SLOT": "Slot",
+      "CONFIRM": "Confirm"
+    },
+    "result": {
+      "ACCEPTED": "Accepted",
+      "REJECTED": "Refused"
+    },
+    "scans": {
+      "time": "Time",
+      "kind": "Scan",
+      "result": "Result",
+      "reason": "Reason",
+      "unit": "Unit",
+      "slot": "Slot",
+      "code": "Scanned code"
+    },
+    "reasons": {
+      "MACHINE_UNKNOWN": "Machine not found",
+      "MACHINE_NOT_READY": "The machine cannot be refilled now",
+      "UNIT_UNKNOWN": "Unit not found",
+      "UNIT_WRONG_COUNTRY": "The unit belongs to another country",
+      "UNIT_ALREADY_ASSIGNED": "The unit is already in a slot",
+      "UNIT_NOT_AVAILABLE": "The unit cannot be loaded (damaged, lost, sold or held)",
+      "UNIT_IN_ANOTHER_SESSION": "The unit is being loaded in another session",
+      "NO_EMPTY_SLOT": "No empty slot left",
+      "SLOT_UNKNOWN": "Not a slot code",
+      "SLOT_OCCUPIED": "The slot is already occupied",
+      "SLOT_NOT_AVAILABLE": "The slot is faulted or disabled",
+      "SLOT_TAKEN_BY_OTHER": "Another session is filling that slot",
+      "SLOT_WRONG": "Not the recommended slot",
+      "ITEM_STATE": "The step was not in the right state",
+      "SESSION_CLOSED": "The session was already closed",
+      "CHANGED_MEANWHILE": "The unit or slot changed while loading"
+    },
+    "slotState": {
+      "EMPTY": "Empty",
+      "OCCUPIED": "Occupied",
+      "TARGETED": "Being filled",
+      "FAULTY": "Faulty",
+      "DISABLED": "Disabled"
+    },
+    "board": {
+      "legend": "Slot colours"
+    },
+    "verification": {
+      "DECLARED": "Declared by staff",
+      "GUIDED": "Guided",
+      "SENSED": "Sensed"
+    },
+    "contents": {
+      "title": "Slot contents",
+      "help": "What is loaded in each slot of this machine.",
+      "helpUnload": "Select a slot to see what is in it. You can unload a slot and return the unit to a warehouse.",
+      "summary": "{{occupied}} of {{total}} slots are occupied.",
+      "unit": "Unit",
+      "loadedAt": "Loaded",
+      "verification": "Verification",
+      "emptySlot": "This slot is empty."
+    },
+    "unload": {
+      "action": "Unload slot",
+      "title": "Unload {{code}}",
+      "message": "Take {{unit}} {{product}} out of the slot and return it to a warehouse. This is recorded in the unit's history.",
+      "warehouse": "Return to warehouse",
+      "confirm": "Unload",
+      "toast": "Unit returned to the warehouse",
+      "errors": {
+        "warehouseRequired": "Choose a warehouse"
+      }
+    }
+  },
+  "refillApp": {
+    "title": "Refill",
+    "online": "Online",
+    "offline": "Offline",
+    "home": {
+      "title": "Start a refill",
+      "hint": "Scan the QR code on the machine to begin.",
+      "type": "Or type the machine code",
+      "open": "Your open sessions",
+      "openOffline": "Open sessions need a connection.",
+      "noOpen": "No open sessions.",
+      "continue": "Continue"
+    },
+    "scan": {
+      "camera": "Scan with the camera",
+      "closeCamera": "Close the camera",
+      "type": "Or type the code",
+      "send": "Send",
+      "starting": "Starting the camera…",
+      "aim": "Point the camera at the QR code",
+      "denied": "Camera access was refused. Allow the camera for this site in your browser settings, or type the code.",
+      "unsupported": "No usable camera was found on this device. Type the code instead.",
+      "error": "The camera could not start. Type the code instead."
+    },
+    "session": {
+      "back": "Back",
+      "offline": "No connection. You can look at the slots but not scan until it is back.",
+      "lastKnown": "No connection. These are the slots as last seen on this phone ({{time}}). Scanning needs a connection.",
+      "progress": "Progress of this refill",
+      "emptySlots": "Empty slots",
+      "slots": "All slots",
+      "close": "Finish refill",
+      "closeTitle": "Finish this refill?",
+      "closeMessage": "Units you scanned but did not place are cancelled.",
+      "closeConfirm": "Finish refill"
+    },
+    "stage": {
+      "unit": "Unit",
+      "cancel": "Cancel this unit",
+      "scanUnit": {
+        "title": "Scan the next unit",
+        "hint": "Scan the QR code on the unit you are about to load."
+      },
+      "scanSlot": {
+        "title": "Go to slot",
+        "hint": "Open the slot, then scan the QR code on it to confirm it is the right one.",
+        "next": "This slot is not usable: next slot"
+      },
+      "confirm": {
+        "title": "Put the unit in",
+        "hint": "When the unit is in the slot, tap the button.",
+        "done": "Done: it is in the slot"
+      },
+      "closed": {
+        "title": "Refill finished",
+        "back": "Start another"
+      }
+    },
+    "banner": {
+      "network": "No connection. This was not confirmed. Try again.",
+      "retry": "Try again",
+      "nextSlot": "Use the next slot",
+      "dismiss": "Dismiss",
+      "other": "Something went wrong. Try again."
+    },
+    "toasts": {
+      "loaded": "{{unit}} loaded into {{slot}}",
+      "cancelled": "Unit cancelled",
+      "closed": "Refill finished"
+    }
+  },
+  "store": {
+    "loadError": "We could not load this page. Please try again.",
+    "available": "Available: {{count}}",
+    "soldOut": "Not available right now",
+    "nav": {
+      "label": "Store sections",
+      "products": "Products",
+      "machines": "Machines",
+      "account": "Profile",
+      "tabs": "Store tabs"
+    },
+    "country": {
+      "label": "Country"
+    },
+    "home": {
+      "title": "Handmade Murano glass, ready when you are",
+      "subtitle": "Each piece is made by hand. Buy on your phone, then pick it up at a Hedix machine in {{country}}.",
+      "searchPlaceholder": "Search products",
+      "categories": "Categories",
+      "allCategories": "All",
+      "empty": "No products match your search.",
+      "emptyHint": "Try another word or another category.",
+      "count": "Products: {{count}}"
+    },
+    "product": {
+      "from": "From",
+      "back": "Back to the store",
+      "options": "Options",
+      "where": "Where to find it",
+      "whereEmpty": "It is not in any machine right now.",
+      "notInCountry": "This product is not sold in {{country}}."
+    },
+    "machines": {
+      "title": "Machines",
+      "subtitle": "Hedix machines in {{country}}",
+      "online": "Online",
+      "offline": "Offline",
+      "inside": "Items inside: {{count}}",
+      "empty": "There are no machines in {{country}} yet."
+    },
+    "machine": {
+      "online": "Machine online",
+      "offline": "Machine offline",
+      "offlineNotice": "This machine is offline, so you cannot buy from it right now.",
+      "pausedNotice": "Purchases from this machine are paused right now.",
+      "empty": "Nothing is available in this machine right now.",
+      "explore": "Explore all products and machines",
+      "notFound": "We could not find this machine.",
+      "buy": "Buy",
+      "buyItem": "Buy {{name}}"
+    },
+    "checkout": {
+      "title": "Checkout",
+      "back": "Back to the machine",
+      "summary": "Your item",
+      "pickupAt": "Pick it up at {{location}}",
+      "email": "Email",
+      "emailHint": "We send your receipt and order link here. No account needed.",
+      "emailInvalid": "Enter a valid email address.",
+      "holdNote": "We keep this item for you for a few minutes while you pay.",
+      "submit": "Continue to payment",
+      "gone": "This product is no longer in this machine.",
+      "errors": {
+        "SOLD_OUT": "Sorry, this product just sold out in this machine.",
+        "MACHINE_UNAVAILABLE": "This machine is not taking orders right now. Try again later.",
+        "NOT_FOR_SALE": "This product is not for sale at this machine.",
+        "HOLD_EXPIRED": "Your reservation ran out before the payment started. Please try again.",
+        "NOT_FOUND": "We could not find this machine or product.",
+        "PAYMENT_START_FAILED": "We could not start the payment. Nothing was charged. Please try again.",
+        "PICKUP_TOO_SOON": "This pickup time is too soon. Choose a later time, or buy now.",
+        "PICKUP_TOO_FAR": "This pickup time is too far ahead. Choose a time within 7 days.",
+        "PICKUP_INVALID": "Choose a valid pickup time.",
+        "WALLET_CODE_INVALID": "The code is wrong or has expired. Ask for a new one.",
+        "WALLET_INSUFFICIENT": "Your credit does not cover this price.",
+        "PROMO_INVALID": "This code is not valid.",
+        "PROMO_NOT_APPLICABLE": "This code does not apply to this product or machine.",
+        "PROMO_USED_UP": "This code has been fully used.",
+        "PROMO_ALREADY_USED": "You have already used this code.",
+        "TOO_MANY_HOLDS": "You already have unpaid orders. Pay for them or wait a few minutes for them to expire."
+      }
+    },
+    "order": {
+      "progress": "Order progress",
+      "steps": {
+        "reserved": "Reserved",
+        "paid": "Paid",
+        "ready": "Ready for pickup"
+      },
+      "title": {
+        "HOLD_ACTIVE": "Your item is reserved",
+        "PAYMENT_PENDING": "Waiting for your payment",
+        "PAID": "Payment received",
+        "READY_FOR_PICKUP": "Ready for pickup",
+        "PAYMENT_FAILED": "Payment failed",
+        "HOLD_EXPIRED": "Reservation expired",
+        "REVIEW_REQUIRED": "We are checking your payment",
+        "REFUND_PENDING": "Your money will be refunded",
+        "other": "Your order",
+        "RELEASING": "Opening your box",
+        "FULFILLED": "Picked up",
+        "RELEASE_FAILED": "The box did not open",
+        "REFUNDED": "Refunded to your credit"
+      },
+      "text": {
+        "HOLD_ACTIVE": "Pay before the timer ends to keep this item.",
+        "PAYMENT_PENDING": "Finish the payment before the timer ends. This page updates by itself.",
+        "PAID": "Thank you. We are getting your box ready.",
+        "READY_FOR_PICKUP": "Your item is waiting in box {{box}} at {{location}}. When you are at the machine, press OPEN BOX in the email we sent you.",
+        "PAYMENT_FAILED": "The payment did not go through and nothing was charged. The item is free again; you can try once more from the machine page.",
+        "HOLD_EXPIRED": "The time to pay ran out, so the item was released. You can start again from the machine page.",
+        "REVIEW_REQUIRED": "The payment we received needs a quick check by our team. We will contact you by email.",
+        "REFUND_PENDING": "Your payment arrived after the reservation ended, so we will refund it. No action is needed.",
+        "other": "We will email you when anything changes.",
+        "RELEASING": "Box {{box}} is opening at {{location}}.",
+        "FULFILLED": "You picked up your item. Thank you for using Hedix.",
+        "RELEASE_FAILED": "Box {{box}} could not be opened. Our team will contact you by email.",
+        "RESERVED": "Your item is reserved in box {{box}} at {{location}}. At the pickup time, press OPEN BOX in the email we sent you.",
+        "REFUNDED": "{{amount}} was added to your Hedix credit. Use it next time with the same email address.",
+        "REFUNDED_EXPIRED": "You did not pick it up in time, so the reservation was cancelled and {{amount}} was added to your Hedix credit."
+      },
+      "holdLeft": "Time left to pay:",
+      "holdEnding": "Time is up. Checking your order…",
+      "payNow": "Pay now",
+      "summary": "Order summary",
+      "machine": "Machine",
+      "box": "Box",
+      "email": "Email",
+      "backToMachine": "Back to the machine",
+      "noToken": "Open your order from the link in your email.",
+      "noTokenHint": "For your privacy, an order can only be opened with its private link.",
+      "notFound": "We could not open this order."
+    },
+    "pay": {
+      "title": "Test payment",
+      "testNotice": "This is a test payment page. No real money is charged.",
+      "pay": "Pay",
+      "fail": "Make it fail",
+      "sent": "Done. Open your order from the link in your email to see the result.",
+      "backToOrder": "Back to the order",
+      "unavailable": "This test payment page is not available."
+    },
+    "pickup": {
+      "progress": "Opening progress",
+      "where": "Your box",
+      "open": "OPEN BOX",
+      "openNote": "Press only when you are standing at the machine. The box opens right away.",
+      "noToken": "Open this page from the OPEN BOX button in your email.",
+      "notFound": "This pickup link is not valid any more.",
+      "steps": {
+        "sent": "Sent to the machine",
+        "received": "Machine got it",
+        "opened": "Box unlocked",
+        "done": "Item taken"
+      },
+      "title": {
+        "READY_FOR_PICKUP": "Your item is ready",
+        "RELEASING": "Opening your box…",
+        "FULFILLED": "Enjoy your item",
+        "RELEASE_FAILED": "The box did not open",
+        "REVIEW_REQUIRED": "We are checking the machine",
+        "other": "Your pickup",
+        "REFUNDED": "Reservation cancelled",
+        "RESERVED": "Your item is reserved"
+      },
+      "text": {
+        "READY_FOR_PICKUP": "Go to the machine and find box {{box}}. Then press OPEN BOX.",
+        "RELEASING": "Box {{box}} is opening. Keep this page open.",
+        "FULFILLED": "Box {{box}} opened and your item was taken. Thank you for using Hedix.",
+        "RELEASE_FAILED": "Box {{box}} could not be opened. Our team has been told and will contact you by email.",
+        "REVIEW_REQUIRED": "We could not confirm that box {{box}} opened. Our team will check and contact you by email. Please do not press again.",
+        "other": "This order cannot be picked up. Check your email for details.",
+        "REFUNDED": "This order was refunded to your Hedix credit.",
+        "RESERVED": "Come to the machine at your pickup time and find box {{box}}. OPEN BOX works only then."
+      },
+      "blockers": {
+        "NOT_READY": "This order is not ready for pickup.",
+        "ALLOCATION_INVALID": "There is a problem with your box. Our team will contact you.",
+        "MACHINE_UNAVAILABLE": "The machine is not connected right now. Try again in a minute.",
+        "SLOT_NOT_READY": "Your box is out of service right now. Our team will contact you.",
+        "NO_OUTPUT": "Your box cannot be opened remotely right now. Our team will contact you.",
+        "other": "The box cannot be opened right now. Try again in a minute.",
+        "TOO_EARLY": "It is not your pickup time yet. Come back at the time shown.",
+        "WINDOW_CLOSED": "Your pickup time has passed. Your money will go to your Hedix credit."
+      }
+    },
+    "reserve": {
+      "when": "When do you want it?",
+      "now": "Now",
+      "later": "Reserve for later",
+      "time": "Pickup time",
+      "hint": "Machine local time ({{zone}}). You have {{grace}} minutes from this time to pick it up.",
+      "window": "Pickup time"
+    },
+    "wallet": {
+      "use": "Use my Hedix credit",
+      "title": "Hedix credit",
+      "sendHelp": "We email you a 6-digit code to show your credit.",
+      "send": "Email me a code",
+      "code": "Code from the email",
+      "codeHelp": "The code works for 10 minutes.",
+      "check": "Check",
+      "balance": "Your credit:",
+      "covers": "Your credit covers this price. No card needed.",
+      "notEnough": "Your credit does not cover the whole price, so you will pay by card.",
+      "again": "Use another code",
+      "payNote": "The price is taken from your credit right away.",
+      "submit": "Pay with my credit"
+    },
+    "promo": {
+      "label": "Promotion code",
+      "apply": "Apply",
+      "remove": "Remove",
+      "applied": "Code {{code}} applied",
+      "listPrice": "Price before discount",
+      "sale": "Sale",
+      "codeLine": "Code {{code}}"
+    },
+    "box": {
+      "label": "Box {{code}}"
+    },
+    "account": {
+      "title": "Profile",
+      "language": "Language",
+      "signInTitle": "Your orders and credit",
+      "signInHelp": "Enter the email you used at checkout. We send you a 6-digit code: no password needed.",
+      "email": "Email",
+      "sendCode": "Send code",
+      "codeSent": "If {{email}} has Hedix orders, a code is on its way. It works for 10 minutes.",
+      "code": "6-digit code",
+      "signIn": "Sign in",
+      "otherEmail": "Use another email",
+      "badCode": "That code is wrong or expired. Ask for a new one.",
+      "signedInAs": "Signed in",
+      "signOut": "Sign out",
+      "credit": "Hedix credit",
+      "noCredit": "No credit yet.",
+      "orders": "Your orders",
+      "noOrders": "No orders yet."
+    },
+    "announce": "Pick up at any Hedix machine · Secure payment",
+    "footer": "Handmade Murano glass jewellery"
+  },
+  "orders": {
+    "title": "Orders",
+    "subtitle": "Customer orders from the storefront.",
+    "searchPlaceholder": "Order code or customer email",
+    "columns": {
+      "code": "Order",
+      "status": "Status",
+      "product": "Product",
+      "total": "Total",
+      "customer": "Customer",
+      "machine": "Machine",
+      "created": "Created",
+      "pickup": "Pickup"
+    },
+    "filters": {
+      "allStatuses": "All statuses",
+      "country": "Country",
+      "allCountries": "All countries",
+      "from": "From",
+      "to": "To",
+      "kind": "Type",
+      "allKinds": "All types"
+    },
+    "empty": {
+      "title": "No orders yet",
+      "hint": "Orders appear here when customers buy from a machine."
+    },
+    "status": {
+      "HOLD_ACTIVE": "Reserved",
+      "PAYMENT_PENDING": "Payment pending",
+      "PAID": "Paid",
+      "READY_FOR_PICKUP": "Ready for pickup",
+      "RELEASING": "Releasing",
+      "FULFILLED": "Fulfilled",
+      "HOLD_EXPIRED": "Hold expired",
+      "PAYMENT_FAILED": "Payment failed",
+      "RELEASE_FAILED": "Release failed",
+      "REVIEW_REQUIRED": "Needs review",
+      "REFUND_PENDING": "Refund pending",
+      "REFUNDED": "Refunded"
+    },
+    "paymentStatus": {
+      "PENDING": "Pending",
+      "CAPTURED": "Captured",
+      "FAILED": "Failed",
+      "CANCELLED": "Cancelled"
+    },
+    "detail": {
+      "back": "Back to orders",
+      "customer": "Customer",
+      "machine": "Machine",
+      "created": "Created",
+      "paid": "Paid",
+      "holdUntil": "Hold until",
+      "language": "Language",
+      "items": "Items",
+      "payments": "Payments",
+      "timeline": "Timeline",
+      "none": "Nothing yet.",
+      "release": "Box release",
+      "reservation": "Reservation",
+      "refund": "Refund"
+    },
+    "items": {
+      "product": "Product",
+      "sku": "SKU",
+      "box": "Machine / box",
+      "price": "Price",
+      "hold": "Hold",
+      "holding": "Holding the unit",
+      "released": "Released {{when}}",
+      "discounted": "was {{list}} ({{names}})"
+    },
+    "payments": {
+      "provider": "Provider",
+      "reference": "Reference",
+      "status": "Status",
+      "amount": "Amount",
+      "created": "Created",
+      "captured": "Captured"
+    },
+    "events": {
+      "HOLD_CREATED": "Item reserved",
+      "PAYMENT_STARTED": "Payment started",
+      "PAYMENT_CAPTURED": "Payment captured",
+      "READY_FOR_PICKUP": "Ready for pickup",
+      "PAYMENT_MISMATCH": "Payment amount did not match",
+      "LATE_PAYMENT": "Payment arrived late",
+      "HOLD_EXPIRED": "Hold expired",
+      "PAYMENT_FAILED": "Payment failed",
+      "RELEASE_REQUESTED": "OPEN BOX pressed",
+      "RELEASE_CONFIRMED": "Release confirmed by the machine",
+      "RELEASE_FAILED": "Release failed",
+      "RELEASE_UNKNOWN": "Release outcome unknown",
+      "RELEASE_NOT_DELIVERED": "Command did not reach the machine",
+      "REVIEW_RESOLVED": "Resolved by staff",
+      "RESERVATION_EXPIRED": "Reservation expired",
+      "REFUNDED_TO_WALLET": "Refunded to wallet"
+    },
+    "commands": {
+      "command": "Command",
+      "status": "Status",
+      "lastEvent": "Last event",
+      "sent": "Sent",
+      "completed": "Finished"
+    },
+    "commandStatus": {
+      "PENDING": "Waiting",
+      "SENT": "Sent",
+      "RECEIVED": "Received",
+      "CONFIRMED": "Confirmed",
+      "FAILED": "Failed",
+      "UNKNOWN": "Unknown"
+    },
+    "review": {
+      "title": "Resolve the release",
+      "help": "Check the machine first. Then record what really happened.",
+      "FULFILLED": "Customer has the item",
+      "READY_FOR_PICKUP": "Item is still in the box",
+      "save": "Save decision",
+      "confirm": {
+        "FULFILLED": "The order becomes fulfilled and the unit is marked sold.",
+        "READY_FOR_PICKUP": "The customer can press OPEN BOX again. Only choose this if the item is still in the box.",
+        "REFUND_PENDING": "The order waits for a refund to the wallet. Choose this only if the item is still in the box."
+      },
+      "REFUND_PENDING": "Customer did not get it: refund"
+    },
+    "kind": {
+      "instant": "Now",
+      "reservation": "Reservation"
+    },
+    "reservationStatus": {
+      "PAYMENT_PENDING": "Payment pending",
+      "RESERVED": "Reserved",
+      "PICKUP_AVAILABLE": "Pickup open",
+      "FULFILLED": "Picked up",
+      "EXPIRED": "Expired",
+      "REFUND_PENDING": "Refund pending",
+      "REFUNDED_TO_WALLET": "Refunded to wallet",
+      "REVIEW_REQUIRED": "Needs review",
+      "CANCELLED": "Cancelled"
+    },
+    "refund": {
+      "title": "Refund",
+      "help": "This order is waiting for a refund. It goes to the customer’s wallet in the order currency.",
+      "action": "Refund to wallet",
+      "confirm": "The full amount is added to the customer’s wallet. This cannot be undone.",
+      "method": {
+        "WALLET": "Wallet"
+      },
+      "reason": {
+        "RESERVATION_EXPIRED": "Reservation expired",
+        "STAFF_REFUND": "Refunded by staff"
+      }
+    }
+  },
+  "wallets": {
+    "title": "Wallets",
+    "subtitle": "Customer credit per currency. It comes only from refunds.",
+    "searchPlaceholder": "Customer email",
+    "columns": {
+      "customer": "Customer",
+      "balance": "Balance",
+      "updated": "Last change"
+    },
+    "empty": {
+      "title": "No wallets yet",
+      "hint": "A wallet appears when a customer gets credit."
+    },
+    "back": "Back to wallets",
+    "ledger": {
+      "title": "Ledger",
+      "time": "Time",
+      "kind": "Type",
+      "amount": "Amount",
+      "after": "Balance after",
+      "order": "Order",
+      "note": "Note"
+    },
+    "kind": {
+      "REFUND_CREDIT": "Refund credit",
+      "PURCHASE_DEBIT": "Purchase"
+    }
+  },
+  "operations": {
+    "title": "Operations Center",
+    "subtitle": "Live alerts for your machines and orders.",
+    "updated": "Live alerts. Updated {{time}}, refreshes every 30 seconds.",
+    "allClear": "All clear: nothing needs attention right now.",
+    "never": "never",
+    "lastHeartbeat": "Last heartbeat: {{time}}",
+    "windowEnds": "Window ends {{time}}",
+    "paidAt": "Paid {{time}}",
+    "showing": "Showing the oldest {{shown}} of {{total}}",
+    "severity": {
+      "critical": "Critical",
+      "warning": "Warning",
+      "info": "Heads up"
+    },
+    "groups": {
+      "machinesOffline": "Machines offline",
+      "slotsFaulted": "Faulted boxes",
+      "releaseFailed": "Release failed",
+      "reviewRequired": "Release outcome unknown",
+      "refundPending": "Refunds pending",
+      "paidNotDispensed": "Paid, not dispensed",
+      "reservationsExpiring": "Reservations expiring"
+    },
+    "hints": {
+      "machinesOffline": "Active machines not connected. Customers cannot buy from them.",
+      "slotsFaulted": "Boxes marked faulted on active machines.",
+      "releaseFailed": "The box did not open. Open the order to retry or refund.",
+      "reviewRequired": "Nobody knows if the box opened. Check the machine, then record the outcome.",
+      "refundPending": "Waiting for finance to refund to the wallet.",
+      "paidNotDispensed": "Instant orders paid a while ago whose box was never opened.",
+      "reservationsExpiring": "Pickup windows ending soon, item still in the box."
+    }
+  },
+  "reports": {
+    "title": "Reports",
+    "subtitle": "Sales from paid orders, per currency.",
+    "groupByLabel": "Group by",
+    "groupBy": {
+      "day": "Day (UTC)",
+      "country": "Country",
+      "machine": "Machine",
+      "product": "Product"
+    },
+    "columns": {
+      "orders": "Orders",
+      "gross": "Sales"
+    },
+    "summary": {
+      "gross": "Sales ({{currency}})",
+      "orders": "Paid orders",
+      "refunded": "Refunded ({{count}})",
+      "net": "Net"
+    },
+    "badRange": "The start date must be on or before the end date.",
+    "empty": {
+      "title": "No sales in this range",
+      "hint": "Try a wider date range or another country."
+    },
+    "export": {
+      "button": "Export CSV",
+      "tooLarge": "Too many orders to export. Narrow the dates or filters."
+    }
+  },
+  "promotions": {
+    "title": "Promotions",
+    "subtitle": "Automatic sales and promotion codes, per country.",
+    "new": "New promotion",
+    "searchPlaceholder": "Name or code",
+    "allKinds": "All kinds",
+    "everything": "Everything",
+    "products": "{{count}} products",
+    "machines": "{{count}} machines",
+    "usedNote": "Used {{count}} times: the code and the discount can no longer change.",
+    "columns": {
+      "name": "Name",
+      "kind": "Kind / code",
+      "value": "Discount",
+      "country": "Country",
+      "appliesTo": "Applies to",
+      "dates": "Dates",
+      "used": "Used",
+      "state": "State"
+    },
+    "kind": {
+      "AUTOMATIC": "Automatic sale",
+      "CODE": "Code"
+    },
+    "kindHint": {
+      "AUTOMATIC": "Lowers the shown price for everyone. Only the biggest sale counts.",
+      "CODE": "The customer types the code at checkout. It applies after any sale."
+    },
+    "type": {
+      "PERCENT": "Percent off",
+      "FIXED": "Amount off"
+    },
+    "state": {
+      "live": "Live",
+      "scheduled": "Scheduled",
+      "ended": "Ended",
+      "off": "Off"
+    },
+    "fields": {
+      "name": "Name",
+      "kind": "Kind",
+      "country": "Country",
+      "code": "Code",
+      "type": "Discount type",
+      "percent": "Percent",
+      "amount": "Amount",
+      "startsAt": "Starts",
+      "endsAt": "Ends",
+      "maxUses": "Total uses",
+      "oncePerCustomer": "Once per customer email",
+      "products": "Products",
+      "machines": "Machines",
+      "isActive": "Active"
+    },
+    "hints": {
+      "maxUses": "Empty means no limit.",
+      "all": "Tick none to include all."
+    },
+    "drawer": {
+      "createTitle": "New promotion",
+      "editTitle": "Edit promotion"
+    },
+    "toasts": {
+      "created": "Promotion created.",
+      "saved": "Promotion saved."
+    },
+    "empty": {
+      "title": "No promotions yet",
+      "hint": "Create an automatic sale or a code."
+    },
+    "errors": {
+      "nameRequired": "Enter a name.",
+      "countryRequired": "Choose a country.",
+      "code": "3 to 32 letters, digits or -.",
+      "percent": "A whole number from 1 to 100.",
+      "amount": "Enter an amount above zero.",
+      "dates": "The end must be after the start.",
+      "maxUses": "A whole number of 1 or more.",
+      "PROMO_CODE_TAKEN": "Another promotion already uses this code.",
+      "PROMOTION_IN_USE": "This promotion was already used: create a new one to change the discount."
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "The wording of customer emails, per language. The layout stays the same.",
+    "templateLabel": "Email",
+    "languageLabel": "Language",
+    "templates": {
+      "order_confirmation": "Order confirmation",
+      "wallet_code": "Credit code",
+      "wallet_credit": "Credit added"
+    },
+    "languages": {
+      "en": "English",
+      "ar": "Arabic",
+      "tr": "Turkish"
+    },
+    "fields": {
+      "subject": "Subject",
+      "hello": "Greeting",
+      "item": "Label: item",
+      "machine": "Label: machine",
+      "box": "Label: box",
+      "total": "Label: total",
+      "pickupWindow": "Label: pickup time",
+      "openBox": "OPEN BOX button",
+      "openBoxNote": "Note under OPEN BOX",
+      "cta": "Order link text",
+      "note": "Closing note",
+      "body": "Message",
+      "reasonExpired": "Reason: reservation not collected",
+      "reasonOther": "Reason: refund"
+    },
+    "placeholders": "Can use: {{list}}",
+    "preview": "Preview",
+    "subject": "Subject",
+    "reset": "Reset to default",
+    "saved": "Email wording saved."
+  },
+  "dashboard": {
+    "refresh": "Refresh",
+    "updated": "updated {{when}}",
+    "nothing": "Nothing to show for your role yet.",
+    "sales24h": "Sales · last 24 h",
+    "sales24hIn": "Sales · last 24 h · {{currency}}",
+    "noSales": "No sales yet in this period.",
+    "ordersVsPrev": "{{count}} orders · {{prev}} the 24 h before",
+    "machinesOnline": "Machines online",
+    "offline": "{{count}} offline",
+    "slotFill": "Average slot fill",
+    "unitsInSlots": "{{filled}} of {{slots}} boxes filled",
+    "pendingReservations": "Pending reservations",
+    "releaseFailed": "Failed releases · 24 h",
+    "reviewRequired": "{{count}} waiting for review",
+    "refundsPending": "Refunds pending",
+    "unitsInWarehouse": "Units in warehouses",
+    "unitsBreakdown": "{{slot}} in machines · {{sold}} sold · {{damaged}} damaged",
+    "refillOpen": "Refill sessions open",
+    "refillDone": "{{count}} finished in 24 h",
+    "ordersChart": "Orders · last 14 days",
+    "ordersNotMoney": "Orders, not money: currencies are never added together",
+    "alerts": "Operations center",
+    "openOperations": "Open",
+    "allClear": "All clear: nothing needs attention.",
+    "topMachines": "Top machines · 30 days",
+    "topProducts": "Top products · units sold · 30 days",
+    "openReports": "Reports",
+    "fleet": "Machine fleet",
+    "allMachines": "All {{count}}",
+    "recentOrders": "Recent orders",
+    "allOrders": "All orders"
+  },
+  "pricing": {
+    "title": "Products & pricing",
+    "subtitle": "Catalog, prices and costs per country, with a full change history.",
+    "tabs": {
+      "products": "Products",
+      "pricing": "Pricing",
+      "changes": "Price changes"
+    },
+    "market": "Market",
+    "counts": "{{priced}} of {{all}} priced · {{below}} below cost",
+    "noMarkets": "No country with a currency is available to you.",
+    "unpriced": "No price",
+    "selectPage": "Select this page",
+    "searchPlaceholder": "Search product, SKU or code",
+    "columns": {
+      "product": "Product",
+      "category": "Category",
+      "cost": "Cost",
+      "price": "Price",
+      "margin": "Margin",
+      "status": "Status"
+    },
+    "filters": {
+      "anyPrice": "Any price",
+      "priced": "Priced",
+      "unpriced": "Not priced",
+      "belowCost": "Below cost only"
+    },
+    "empty": {
+      "title": "No products match",
+      "hint": "Change the filters or add products first."
+    },
+    "bulk": {
+      "title": "Change prices",
+      "field": "Change",
+      "mode": "How",
+      "value": "Value",
+      "preview": "Preview changes",
+      "selected": "{{count}} selected product(s)",
+      "filtered": "All {{count}} product(s) matching the filters",
+      "selectedButton": "Change selected ({{count}})",
+      "filteredButton": "Change all filtered ({{count}})",
+      "modes": {
+        "set": "Set to a value ({{currency}})",
+        "percent": "Up or down by %",
+        "amount": "Up or down by an amount ({{currency}})"
+      },
+      "hints": {
+        "set": "For example 125.50",
+        "percent": "For example 10 or -5.5",
+        "amount": "For example 5 or -2.50"
+      }
+    },
+    "edit": {
+      "title": "Edit price",
+      "priceRequired": "Enter a price above zero",
+      "invalid": "Invalid amount",
+      "costHint": "What one unit costs you; leave empty if unknown"
+    },
+    "import": {
+      "title": "Import prices",
+      "button": "Import CSV"
+    },
+    "review": {
+      "changes": "to change",
+      "unchanged": "unchanged",
+      "skipped": "skipped",
+      "skip": {
+        "NO_PRICE": "{{count}} without a price (set a price first)",
+        "NO_COST": "{{count}} without a cost",
+        "INVALID": "{{count}} would become zero or negative"
+      },
+      "line": "Line {{line}}:",
+      "error": {
+        "Unknown SKU": "unknown SKU",
+        "Same SKU twice": "same SKU twice",
+        "Invalid price": "invalid price",
+        "Invalid cost": "invalid cost"
+      },
+      "more": "and {{count}} more",
+      "belowCost": "{{count}} price(s) will be below cost. I understand and want to save them.",
+      "apply": "Apply {{count}} change(s)",
+      "stale": "Prices changed since this preview. Close and preview again.",
+      "saved": "{{count}} price(s) saved"
+    },
+    "changes": {
+      "when": "When",
+      "source": "Source",
+      "who": "By",
+      "empty": "No price changes yet",
+      "sources": {
+        "manual": "Single edit",
+        "bulk": "Bulk change",
+        "import": "CSV import"
+      }
+    }
+  },
+  "finance": {
+    "title": "Finance",
+    "subtitle": "Profit, costs, cashflow and balances per country and currency.",
+    "market": "Market",
+    "month": "Month",
+    "noMixing": "Each currency on its own; never added together.",
+    "noPrevious": "no previous month",
+    "vsPrevious": "vs previous month",
+    "from": "From",
+    "to": "To",
+    "tabs": {
+      "dashboard": "Dashboard",
+      "pnl": "Profit & loss",
+      "expenses": "Expenses",
+      "cashflow": "Cashflow & balances",
+      "settings": "Settings"
+    },
+    "lines": {
+      "grossSales": "Gross sales",
+      "discounts": "Discounts",
+      "sales": "Sales",
+      "refunds": "Refunds (to wallet)",
+      "netSales": "Net sales",
+      "cogs": "Cost of goods sold",
+      "fees": "Card fees",
+      "grossProfit": "Gross profit",
+      "opex": "Operating costs",
+      "netProfit": "Net profit",
+      "margin": "Net margin",
+      "orders": "Orders",
+      "breakEven": "Break-even orders"
+    },
+    "cash": {
+      "cardIn": "Card payments in",
+      "feesOut": "Card fees",
+      "expensesOut": "Expenses paid",
+      "net": "Net cash",
+      "walletSpent": "Paid from wallet (no new cash)",
+      "walletCredited": "Credited to wallets",
+      "walletNote": "Wallet lines are shown for reference: they move customer credit, not cash."
+    },
+    "categories": {
+      "RENT": "Rent / location fee",
+      "PARTNER_SHARE": "Partner revenue share",
+      "STAFF": "Staff",
+      "MAINTENANCE": "Maintenance",
+      "LOGISTICS": "Logistics",
+      "MARKETING": "Marketing",
+      "SOFTWARE": "Software",
+      "OTHER": "Other"
+    },
+    "kinds": {
+      "FIXED": "Recurring",
+      "ONCE": "One time"
+    },
+    "kindHints": {
+      "FIXED": "Paid at the start of every cycle and spread evenly over its months.",
+      "ONCE": "Paid once in the start month and spread over the months below."
+    },
+    "statuses": {
+      "CONFIRMED": "Confirmed",
+      "CANCELLED": "Cancelled"
+    },
+    "dashboard": {
+      "trend": "Net sales and net profit · 6 months",
+      "expenses": "Operating costs by category (previous month)",
+      "perOrder": "{{amount}} gross profit per order",
+      "noBreakEven": "No profit per order yet",
+      "toGo": "{{count}} more orders to break even",
+      "passed": "Break-even reached",
+      "noExpenses": "No expenses recorded."
+    },
+    "notices": {
+      "noCost": "{{count}} sold item(s) have no cost recorded, so the cost of goods is too low.",
+      "estimatedFees": "{{count}} card fee(s) are estimated from the current rate."
+    },
+    "balances": {
+      "wallet": "Wallet credit owed to customers",
+      "holders": "{{count}} customers with credit",
+      "refunds": "Refunds pending",
+      "orders": "{{count}} orders",
+      "stock": "Stock at cost",
+      "units": "{{count}} units in warehouses and machines",
+      "noCost": "{{count}} without a cost"
+    },
+    "pnl": {
+      "line": "Line",
+      "total": "Total"
+    },
+    "expenses": {
+      "name": "Name",
+      "category": "Category",
+      "kind": "Type",
+      "cycle": "Repeats every (months)",
+      "spread": "Spread over (months)",
+      "start": "Start month",
+      "end": "End month (optional)",
+      "amount": "Amount",
+      "payee": "Paid to",
+      "receipt": "Receipt reference",
+      "note": "Note",
+      "status": "Status",
+      "period": "Period",
+      "share": "Share in {{month}}",
+      "every": "Every {{count}} month(s)",
+      "onceOver": "Once, over {{count}} month(s)",
+      "cancel": "Cancel",
+      "new": "New expense",
+      "edit": "Edit expense",
+      "saved": "Expense saved",
+      "search": "Search name or payee",
+      "allCategories": "All categories",
+      "onlyMonth": "Only {{month}}",
+      "empty": "No expenses",
+      "amountRequired": "Enter an amount above zero"
+    },
+    "fees": {
+      "title": "Card fee rates",
+      "hint": "Kept on every card payment when it is captured; change it when the provider changes its prices.",
+      "percent": "Percent",
+      "fixed": "Fixed per payment",
+      "saved": "Fee rate saved",
+      "invalid": "Percent 0 to 20 and a valid amount"
+    },
+    "locks": {
+      "title": "Closed months",
+      "hint": "A closed month cannot get new, changed or cancelled expenses.",
+      "month": "Month to close",
+      "lock": "Close month",
+      "unlock": "Reopen",
+      "locked": "Month closed",
+      "unlocked": "Month reopened",
+      "none": "No closed months",
+      "closed": "Month closed",
+      "open": "Month open",
+      "blocked": "This month is closed. Reopen it in Finance settings first."
+    }
+  },
+  "profile": {
+    "open": "My profile",
+    "title": "My profile",
+    "subtitle": "Your account and how this console looks for you.",
+    "email": "Email",
+    "role": "Role",
+    "access": "Data access",
+    "permissions": "Permissions",
+    "language": "Language",
+    "details": "Your details",
+    "fullName": "Full name",
+    "save": "Save",
+    "saved": "Saved.",
+    "password": "Change password",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "confirmPassword": "Repeat the new password",
+    "passwordMismatch": "The two new passwords are not the same.",
+    "passwordHint": "At least 12 characters. You will sign in again after the change.",
+    "changePassword": "Change password"
+  }
+}

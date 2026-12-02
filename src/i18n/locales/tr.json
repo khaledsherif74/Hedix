@@ -1,0 +1,2175 @@
+{
+  "common": {
+    "appName": "Hedix",
+    "adminConsole": "Yönetim Konsolu",
+    "loading": "Yükleniyor…",
+    "retry": "Tekrar dene",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "close": "Kapat",
+    "create": "Oluştur",
+    "edit": "Düzenle",
+    "search": "Ara",
+    "all": "Tümü",
+    "active": "Aktif",
+    "inactive": "Pasif",
+    "logout": "Çıkış yap",
+    "language": "Dil",
+    "menu": "Menü",
+    "submenu": "Bölümler",
+    "previous": "Önceki",
+    "next": "Sonraki",
+    "showing": "{{from}}–{{to}} / {{total}}",
+    "remove": "Kaldır",
+    "readOnly": "Salt okunur erişiminiz var.",
+    "status": "Durum",
+    "delete": "Sil",
+    "select": "Seçin…",
+    "allCountries": "Tüm ülkeler",
+    "wholeCountry": "Tüm ülke",
+    "never": "Hiç",
+    "noChanges": "Kaydedilecek değişiklik yok.",
+    "optional": "isteğe bağlı",
+    "back": "Geri"
+  },
+  "auth": {
+    "title": "Giriş yap",
+    "subtitle": "Devam etmek için Hedix hesabınızı kullanın.",
+    "email": "E-posta",
+    "password": "Şifre",
+    "submit": "Giriş yap",
+    "invalidCredentials": "E-posta veya şifre hatalı.",
+    "emailRequired": "E-posta adresinizi girin.",
+    "passwordRequired": "Şifrenizi girin."
+  },
+  "nav": {
+    "overview": "Genel Bakış",
+    "groups": {
+      "business": "İş",
+      "system": "Sistem",
+      "catalog": "Katalog",
+      "inventory": "Stok",
+      "machines": "Makineler",
+      "commerce": "Ticaret"
+    },
+    "countries": "Ülkeler",
+    "partners": "Ortaklar",
+    "locations": "Konumlar",
+    "users": "Kullanıcılar",
+    "roles": "Roller",
+    "audit": "Denetim Kayıtları",
+    "settings": "Ayarlar",
+    "products": "Ürünler",
+    "categories": "Kategoriler",
+    "priceBooks": "Fiyat Listeleri",
+    "stock": "Stok Durumu",
+    "units": "Birimler",
+    "receive": "Stok Kabul",
+    "movements": "Hareketler",
+    "warehouses": "Depolar",
+    "machines": "Makineler",
+    "refill": "Dolum",
+    "tabs": {
+      "overview": "Genel Bakış",
+      "business": "İş",
+      "machineOps": "Makine Operasyonları",
+      "system": "Sistem",
+      "commerce": "Ticaret"
+    },
+    "orders": "Siparişler",
+    "wallets": "Cüzdanlar",
+    "operations": "Operasyon Merkezi",
+    "reports": "Raporlar",
+    "promotions": "Promosyonlar",
+    "notifications": "Bildirimler",
+    "finance": "Finans"
+  },
+  "overview": {
+    "welcome": "Hoş geldiniz, {{name}}",
+    "subtitle": "Bu konsoldaki erişiminiz.",
+    "role": "Rol",
+    "access": "Veri erişimi",
+    "global": "Tüm ülkeler",
+    "scoped": "{{count}} atanmış kapsam",
+    "permissions": "İzinler"
+  },
+  "noAccess": {
+    "title": "Yönetim erişimi yok",
+    "message": "Hesabınızın yönetim konsoluna erişimi yok. Bir hata olduğunu düşünüyorsanız yöneticiyle iletişime geçin."
+  },
+  "forbidden": {
+    "title": "İzin verilmedi",
+    "message": "Bu sayfayı görüntüleme izniniz yok."
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "back": "Konsola dön"
+  },
+  "errors": {
+    "NETWORK_ERROR": "Sunucuya ulaşılamıyor. Bağlantınızı kontrol edip tekrar deneyin.",
+    "UNAUTHORIZED": "Oturumunuzun süresi doldu. Lütfen tekrar giriş yapın.",
+    "FORBIDDEN": "Bunu yapma izniniz yok.",
+    "NOT_FOUND": "Bu öğe bulunamadı.",
+    "CONFLICT": "Bu, mevcut bir kayıtla çakışıyor.",
+    "VALIDATION_ERROR": "Lütfen işaretli alanları kontrol edin.",
+    "RATE_LIMITED": "Çok fazla deneme. Biraz bekleyip tekrar deneyin.",
+    "INTERNAL_ERROR": "Bizim tarafımızda bir sorun oluştu. Tekrar deneyin.",
+    "SERVICE_UNAVAILABLE": "Hizmet geçici olarak kullanılamıyor.",
+    "UNKNOWN": "Bir sorun oluştu. Tekrar deneyin."
+  },
+  "countries": {
+    "title": "Ülkeler",
+    "subtitle": "Ülkeler ve para birimleri.",
+    "new": "Yeni ülke",
+    "searchPlaceholder": "Ada veya koda göre ara",
+    "status": "Durum",
+    "columns": {
+      "code": "Kod",
+      "name": "Ad",
+      "currencies": "Para birimleri",
+      "status": "Durum",
+      "updated": "Güncellendi"
+    },
+    "empty": {
+      "title": "Ülke bulunamadı",
+      "hint": "Farklı bir arama veya filtre deneyin."
+    },
+    "drawer": {
+      "createTitle": "Yeni ülke",
+      "editTitle": "Ülke {{code}}",
+      "details": "Ayrıntılar",
+      "currencies": "Para birimleri",
+      "addCurrency": "Para birimi ekle",
+      "currencyCode": "Para birimi kodu",
+      "exponent": "Ondalık",
+      "default": "Varsayılan",
+      "saveCurrencies": "Para birimlerini kaydet",
+      "globalOnly": "Ülkeleri yalnızca genel yöneticiler değiştirebilir."
+    },
+    "fields": {
+      "code": "Ülke kodu (ISO-2)",
+      "name": "Ad",
+      "isActive": "Aktif"
+    },
+    "errors": {
+      "codeFormat": "Tam olarak 2 harf kullanın.",
+      "nameRequired": "Bir ad girin.",
+      "currencyCodeFormat": "Tam olarak 3 harf kullanın.",
+      "exponentRange": "0 ile 4 arasında bir tam sayı kullanın.",
+      "duplicateCurrency": "Her para birimi yalnızca bir kez eklenebilir.",
+      "oneDefault": "Tam olarak bir varsayılan para birimi seçin."
+    },
+    "toasts": {
+      "created": "Ülke oluşturuldu.",
+      "updated": "Ülke güncellendi.",
+      "currenciesSaved": "Para birimleri kaydedildi."
+    }
+  },
+  "partners": {
+    "title": "Ortaklar",
+    "subtitle": "Makinelere ev sahipliği yapan oteller ve ortak kuruluşlar.",
+    "new": "Yeni ortak",
+    "searchPlaceholder": "Ada veya koda göre ara",
+    "columns": {
+      "code": "Kod",
+      "name": "Ad",
+      "country": "Ülke",
+      "contact": "İletişim",
+      "status": "Durum",
+      "updated": "Güncellendi"
+    },
+    "empty": {
+      "title": "Ortak bulunamadı",
+      "hint": "Farklı bir arama veya filtre deneyin."
+    },
+    "drawer": {
+      "createTitle": "Yeni ortak",
+      "editTitle": "Ortak {{code}}"
+    },
+    "fields": {
+      "code": "Ortak kodu",
+      "name": "Ad",
+      "country": "Ülke",
+      "contactName": "İletişim kişisi",
+      "contactEmail": "İletişim e-postası",
+      "contactPhone": "İletişim telefonu",
+      "isActive": "Aktif"
+    },
+    "errors": {
+      "codeFormat": "2 ile 32 arasında harf, rakam veya tire kullanın.",
+      "nameRequired": "Bir ad girin.",
+      "countryRequired": "Bir ülke seçin.",
+      "emailFormat": "Geçerli bir e-posta adresi girin."
+    },
+    "toasts": {
+      "created": "Ortak oluşturuldu.",
+      "updated": "Ortak güncellendi."
+    }
+  },
+  "locations": {
+    "title": "Konumlar",
+    "subtitle": "Makinelerin kurulu olduğu yerler.",
+    "new": "Yeni konum",
+    "searchPlaceholder": "Ada, koda veya şehre göre ara",
+    "columns": {
+      "code": "Kod",
+      "name": "Ad",
+      "country": "Ülke",
+      "partner": "Ortak",
+      "city": "Şehir",
+      "timezone": "Saat dilimi",
+      "status": "Durum"
+    },
+    "empty": {
+      "title": "Konum bulunamadı",
+      "hint": "Farklı bir arama veya filtre deneyin."
+    },
+    "drawer": {
+      "createTitle": "Yeni konum",
+      "editTitle": "Konum {{code}}"
+    },
+    "fields": {
+      "code": "Konum kodu",
+      "name": "Ad",
+      "country": "Ülke",
+      "partner": "Ortak",
+      "noPartner": "Ortak yok",
+      "address": "Adres",
+      "city": "Şehir",
+      "timezone": "Saat dilimi (IANA)",
+      "timezoneHint": "Örneğin Africa/Cairo, Europe/Istanbul, Asia/Beirut.",
+      "isActive": "Aktif"
+    },
+    "errors": {
+      "codeFormat": "2 ile 32 arasında harf, rakam veya tire kullanın.",
+      "nameRequired": "Bir ad girin.",
+      "countryRequired": "Bir ülke seçin.",
+      "timezoneInvalid": "Geçerli bir IANA saat dilimi girin."
+    },
+    "toasts": {
+      "created": "Konum oluşturuldu.",
+      "updated": "Konum güncellendi."
+    }
+  },
+  "users": {
+    "title": "Kullanıcılar",
+    "subtitle": "Hesaplar, roller ve her kullanıcının görebildiği ülkeler veya konumlar.",
+    "new": "Yeni kullanıcı",
+    "searchPlaceholder": "Ada veya e-postaya göre ara",
+    "allRoles": "Tüm roller",
+    "columns": {
+      "name": "Kullanıcı",
+      "role": "Rol",
+      "access": "Erişim",
+      "status": "Durum",
+      "lastLogin": "Son giriş"
+    },
+    "access": {
+      "global": "Tüm ülkeler",
+      "scopes": "{{count}} kapsam"
+    },
+    "empty": {
+      "title": "Kullanıcı bulunamadı",
+      "hint": "Farklı bir arama veya filtre deneyin."
+    },
+    "drawer": {
+      "createTitle": "Yeni kullanıcı",
+      "editTitle": "{{name}}",
+      "account": "Hesap",
+      "access": "Erişim",
+      "scopes": "Ülkeler ve konumlar",
+      "addScope": "Kapsam ekle",
+      "globalAccess": "Bu rol tüm ülkelere erişebilir.",
+      "passwordHint": "En az 12 karakter.",
+      "selfNote": "Kendi rolünüzü, durumunuzu veya kapsamınızı değiştiremezsiniz.",
+      "resetTitle": "Şifreyi sıfırla",
+      "resetHint": "Yeni bir şifre belirler ve kullanıcının tüm oturumlarını kapatır.",
+      "resetPassword": "Şifreyi sıfırla"
+    },
+    "fields": {
+      "email": "E-posta",
+      "fullName": "Ad soyad",
+      "locale": "Dil",
+      "role": "Rol",
+      "password": "Şifre",
+      "newPassword": "Yeni şifre",
+      "isActive": "Aktif",
+      "country": "Ülke",
+      "location": "Konum"
+    },
+    "locales": {
+      "en": "İngilizce",
+      "ar": "Arapça",
+      "tr": "Türkçe"
+    },
+    "errors": {
+      "emailFormat": "Geçerli bir e-posta adresi girin.",
+      "nameRequired": "Bir ad girin.",
+      "passwordShort": "En az 12 karakter kullanın.",
+      "passwordLong": "Şifre çok uzun (en fazla 72 bayt).",
+      "roleRequired": "Bir rol seçin.",
+      "scopeRequired": "En az bir ülke veya konum ekleyin.",
+      "scopeCountry": "Her kapsam için bir ülke seçin."
+    },
+    "toasts": {
+      "created": "Kullanıcı oluşturuldu.",
+      "updated": "Kullanıcı güncellendi.",
+      "passwordReset": "Şifre sıfırlandı. Kullanıcının oturumu kapatıldı."
+    }
+  },
+  "roles": {
+    "title": "Roller",
+    "subtitle": "Roller ve verdikleri izinler.",
+    "new": "Yeni rol",
+    "columns": {
+      "name": "Ad",
+      "code": "Kod",
+      "type": "Tür",
+      "permissions": "İzinler",
+      "users": "Kullanıcılar"
+    },
+    "types": {
+      "global": "Genel",
+      "system": "Sistem",
+      "custom": "Özel"
+    },
+    "empty": {
+      "title": "Rol bulunamadı",
+      "hint": "Roller yöneticiler tarafından oluşturulur."
+    },
+    "drawer": {
+      "createTitle": "Yeni rol",
+      "editTitle": "Rol {{name}}",
+      "permissions": "İzinler",
+      "globalNote": "Genel roller düzenlenemez.",
+      "selfNote": "Kendi rolünüzü düzenleyemezsiniz.",
+      "heldNote": "Yalnızca tüm izinlerine sahip olduğunuz rolleri düzenleyebilirsiniz."
+    },
+    "fields": {
+      "code": "Rol kodu",
+      "name": "Ad"
+    },
+    "resources": {
+      "countries": "Ülkeler",
+      "partners": "Ortaklar",
+      "locations": "Konumlar",
+      "users": "Kullanıcılar",
+      "roles": "Roller",
+      "settings": "Ayarlar",
+      "audit": "Denetim kayıtları",
+      "products": "Ürünler",
+      "pricebooks": "Fiyat listeleri",
+      "inventory": "Stok"
+    },
+    "actions": {
+      "read": "Görüntüle",
+      "write": "Düzenle"
+    },
+    "errors": {
+      "codeFormat": "Harfle başlayın; 3 ile 40 arasında harf, rakam veya alt çizgi kullanın.",
+      "nameRequired": "Bir ad girin."
+    },
+    "delete": {
+      "title": "Rolü sil",
+      "message": "{{name}} rolü silinsin mi? Bu işlem geri alınamaz."
+    },
+    "toasts": {
+      "created": "Rol oluşturuldu.",
+      "updated": "Rol güncellendi.",
+      "deleted": "Rol silindi."
+    }
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "subtitle": "Sistem genelindeki ayarlar. Değişiklikler denetim kaydına işlenir.",
+    "empty": "Kullanılabilir ayar yok.",
+    "default": "Varsayılan: {{value}}",
+    "updated": "güncellendi {{when}}",
+    "enabled": "Etkin",
+    "disabled": "Devre dışı",
+    "errors": {
+      "integerRequired": "Bir tam sayı girin."
+    },
+    "toasts": {
+      "saved": "Ayar kaydedildi."
+    },
+    "items": {
+      "reservation_grace_minutes": {
+        "label": "Rezervasyon tolerans süresi (dakika)",
+        "description": "Teslim saatinden sonra rezervasyonun sona ermesine kadar geçen dakika."
+      },
+      "reservation_max_days_ahead": {
+        "label": "Rezervasyon aralığı (gün)",
+        "description": "Müşterinin teslim saatini kaç gün öncesinden ayırtabileceği."
+      },
+      "reservation_min_lead_minutes": {
+        "label": "En az rezervasyon süresi (dakika)",
+        "description": "Rezervasyon ile teslim saati arasındaki en az dakika; daha yakını hemen satın almadır."
+      },
+      "checkout_hold_minutes": {
+        "label": "Ödeme bekleme süresi (dakika)",
+        "description": "Alıcı öderken ürünün ayrılmış kaldığı dakika."
+      },
+      "ops_undispensed_minutes": {
+        "label": "Açılmadı uyarısı (dakika)",
+        "description": "Operasyon merkezi: ödenmiş ama açılmamış anlık siparişin işaretlenmesi için ödemeden sonraki dakika."
+      },
+      "ops_expiring_soon_minutes": {
+        "label": "Süresi dolan rezervasyon uyarısı (dakika)",
+        "description": "Operasyon merkezi: teslim penceresi bu kadar dakika içinde biten rezervasyonları işaretle."
+      },
+      "wallet_topup_enabled": {
+        "label": "Kartla cüzdan yükleme",
+        "description": "Müşterilerin cüzdana kartla para eklemesine izin ver (ülke bazında hukuki inceleme bitene kadar kapalı)."
+      }
+    }
+  },
+  "audit": {
+    "title": "Denetim kaydı",
+    "subtitle": "Kim neyi ne zaman değiştirdi. Kayıtlar düzenlenemez veya silinemez.",
+    "system": "Sistem",
+    "filters": {
+      "entityType": "Tür",
+      "allTypes": "Tüm türler",
+      "action": "İşlem, örn. location.update",
+      "country": "Ülke",
+      "from": "Başlangıç",
+      "to": "Bitiş"
+    },
+    "columns": {
+      "time": "Zaman",
+      "actor": "Yapan",
+      "action": "İşlem",
+      "entity": "Varlık",
+      "country": "Ülke"
+    },
+    "empty": {
+      "title": "Denetim kaydı yok",
+      "hint": "Daha geniş bir tarih aralığı veya daha az filtre deneyin."
+    },
+    "drawer": {
+      "ip": "IP adresi",
+      "requestId": "İstek kimliği",
+      "changes": "Değişiklikler",
+      "before": "Önce",
+      "after": "Sonra"
+    },
+    "entityTypes": {
+      "country": "Ülke",
+      "partner": "Ortak",
+      "location": "Konum",
+      "user": "Kullanıcı",
+      "role": "Rol",
+      "setting": "Ayar"
+    }
+  },
+  "categories": {
+    "title": "Kategoriler",
+    "subtitle": "Ürün kategorileri. Adlar İngilizce, Arapça ve Türkçe girilebilir.",
+    "new": "Yeni kategori",
+    "empty": {
+      "title": "Henüz kategori yok",
+      "hint": "İlk kategoriyi oluşturun."
+    },
+    "drawer": {
+      "createTitle": "Yeni kategori",
+      "editTitle": "Kategoriyi düzenle",
+      "names": "Adlar"
+    },
+    "fields": {
+      "parent": "Üst kategori",
+      "noParent": "Üst kategori yok (en üst düzey)",
+      "sortOrder": "Sıralama",
+      "isActive": "Aktif"
+    },
+    "errors": {
+      "nameRequired": "İngilizce adı girin.",
+      "sortOrder": "0 veya daha büyük bir tam sayı kullanın."
+    },
+    "toasts": {
+      "created": "Kategori oluşturuldu.",
+      "updated": "Kategori güncellendi."
+    }
+  },
+  "products": {
+    "title": "Ürünler",
+    "subtitle": "Genel katalog: ürünler, varyantlar, çeviriler ve görseller.",
+    "new": "Yeni ürün",
+    "searchPlaceholder": "Ada, SKU'ya veya koda göre ara",
+    "allCategories": "Tüm kategoriler",
+    "statuses": {
+      "DRAFT": "Taslak",
+      "ACTIVE": "Aktif",
+      "ARCHIVED": "Arşivlendi"
+    },
+    "columns": {
+      "product": "Ürün",
+      "category": "Kategori",
+      "variants": "Varyantlar",
+      "status": "Durum"
+    },
+    "empty": {
+      "title": "Ürün bulunamadı",
+      "hint": "Farklı bir arama veya filtre deneyin."
+    },
+    "create": {
+      "title": "Yeni ürün",
+      "firstVariant": "İlk varyant"
+    },
+    "detail": {
+      "back": "Ürünlere dön",
+      "details": "Ayrıntılar",
+      "translations": "Adlar ve açıklamalar",
+      "variants": "Varyantlar",
+      "images": "Görseller"
+    },
+    "fields": {
+      "name": "Ad",
+      "description": "Açıklama",
+      "category": "Kategori",
+      "noCategory": "Kategori yok",
+      "brand": "Marka",
+      "status": "Durum",
+      "sku": "SKU",
+      "skuHint": "Harf, rakam, nokta, tire veya alt çizgi. Sonradan değiştirilemez.",
+      "attributes": "Özellikler",
+      "attributesHint": "Her satıra bir tane, örneğin size=500ml",
+      "sortOrder": "Sıralama",
+      "variantActive": "Varyant aktif"
+    },
+    "errors": {
+      "nameRequired": "İngilizce adı girin.",
+      "skuFormat": "2 ile 64 arasında harf, rakam, nokta, tire veya alt çizgi kullanın.",
+      "attributesFormat": "Her satırda anahtar=değer kullanın (anahtar en fazla 40, değer en fazla 100 karakter).",
+      "attributesDuplicate": "Her anahtar yalnızca bir kez yazılabilir.",
+      "attributesTooMany": "En fazla 10 özellik.",
+      "sortOrder": "0 veya daha büyük bir tam sayı kullanın."
+    },
+    "variants": {
+      "add": "Varyant ekle",
+      "addTitle": "Yeni varyant",
+      "skuLocked": "SKU değiştirilemez."
+    },
+    "toasts": {
+      "created": "Ürün oluşturuldu.",
+      "updated": "Ürün güncellendi.",
+      "variantAdded": "Varyant eklendi.",
+      "variantUpdated": "Varyant güncellendi.",
+      "imageAdded": "Görsel yüklendi.",
+      "imageUpdated": "Görsel güncellendi.",
+      "imageRemoved": "Görsel kaldırıldı."
+    },
+    "images": {
+      "empty": "Henüz görsel yok.",
+      "primary": "Ana",
+      "makePrimary": "Ana yap",
+      "remove": "Kaldır",
+      "removeTitle": "Görseli kaldır",
+      "removeMessage": "Bu görsel üründen kaldırılsın mı?",
+      "choose": "Bir görsel seçin",
+      "assignVariant": "Varyant",
+      "allVariants": "Tüm varyantlar",
+      "setPrimary": "Ana görsel yap",
+      "upload": "Yükle",
+      "hint": "JPEG, PNG veya WebP, en fazla 2 MB, en fazla 10 görsel.",
+      "errors": {
+        "file": "Önce bir görsel seçin.",
+        "type": "Yalnızca JPEG, PNG veya WebP görselleri kabul edilir.",
+        "size": "Görsel 2 MB'tan büyük."
+      }
+    }
+  },
+  "priceBooks": {
+    "title": "Fiyat listeleri",
+    "subtitle": "Ülke ve para birimi başına fiyatlar. Ülke ve para birimi başına bir aktif fiyat listesi.",
+    "new": "Yeni fiyat listesi",
+    "columns": {
+      "name": "Ad",
+      "country": "Ülke",
+      "currency": "Para birimi",
+      "prices": "Fiyatlar",
+      "status": "Durum"
+    },
+    "empty": {
+      "title": "Fiyat listesi bulunamadı",
+      "hint": "Bir ülkede ürünleri fiyatlandırmak için fiyat listesi oluşturun."
+    },
+    "drawer": {
+      "createTitle": "Yeni fiyat listesi"
+    },
+    "fields": {
+      "country": "Ülke",
+      "currency": "Para birimi",
+      "name": "Ad",
+      "isActive": "Aktif"
+    },
+    "errors": {
+      "countryRequired": "Bir ülke seçin.",
+      "currencyRequired": "Bir para birimi seçin.",
+      "nameRequired": "Bir ad girin.",
+      "amount": "125.50 gibi bir tutar girin (para biriminin ondalık sayısı içinde)."
+    },
+    "toasts": {
+      "created": "Fiyat listesi oluşturuldu.",
+      "updated": "Fiyat listesi güncellendi.",
+      "pricesSaved": "Fiyatlar kaydedildi.",
+      "priceRemoved": "Fiyat kaldırıldı."
+    },
+    "detail": {
+      "back": "Fiyat listelerine dön",
+      "settings": "Ayarlar",
+      "prices": "Fiyatlar",
+      "searchPlaceholder": "SKU veya ürüne göre ara",
+      "sku": "SKU",
+      "product": "Ürün",
+      "amount": "Tutar",
+      "saveChanges": "Değişiklikleri kaydet ({{count}})",
+      "noPrices": "Henüz fiyat yok.",
+      "addTitle": "Fiyat ekle",
+      "addHint": "Ürünleri bulun ve her varyant için {{currency}} cinsinden fiyat girin.",
+      "productSearch": "Ürün ara",
+      "addToBook": "Fiyat listesine ekle",
+      "remove": "Fiyatı kaldır",
+      "removeTitle": "Fiyatı kaldır",
+      "removeMessage": "{{sku}} fiyatı kaldırılsın mı? Varyant bu ülkede satışa kapalı olur."
+    }
+  },
+  "warehouses": {
+    "title": "Depolar",
+    "subtitle": "Stokun kabul edildiği ve tutulduğu yerler, ülke bazında.",
+    "new": "Yeni depo",
+    "searchPlaceholder": "Ada veya koda göre ara",
+    "columns": {
+      "code": "Kod",
+      "name": "Ad",
+      "country": "Ülke",
+      "address": "Adres",
+      "status": "Durum"
+    },
+    "empty": {
+      "title": "Depo bulunamadı",
+      "hint": "Stok kabul etmek için bir depo oluşturun."
+    },
+    "drawer": {
+      "createTitle": "Yeni depo",
+      "editTitle": "Depo {{code}}"
+    },
+    "fields": {
+      "code": "Depo kodu",
+      "name": "Ad",
+      "country": "Ülke",
+      "address": "Adres",
+      "isActive": "Aktif"
+    },
+    "errors": {
+      "codeFormat": "2 ile 32 arasında harf, rakam veya tire kullanın.",
+      "countryRequired": "Bir ülke seçin.",
+      "nameRequired": "Bir ad girin."
+    },
+    "toasts": {
+      "created": "Depo oluşturuldu.",
+      "updated": "Depo güncellendi."
+    }
+  },
+  "inventory": {
+    "allWarehouses": "Tüm depolar",
+    "allStatuses": "Tüm durumlar",
+    "statuses": {
+      "IN_WAREHOUSE": "Depoda",
+      "IN_SLOT": "Makine gözünde",
+      "HELD": "Geçici ayrıldı",
+      "RESERVED": "Rezerve",
+      "SOLD": "Satıldı",
+      "DAMAGED": "Hasarlı",
+      "LOST": "Kayıp"
+    },
+    "types": {
+      "RECEIVED": "Kabul",
+      "TRANSFERRED": "Transfer",
+      "DAMAGED": "Hasarlı işaretle",
+      "LOST": "Kayıp işaretle",
+      "FOUND": "Bulundu işaretle",
+      "RESTORED": "Stoğa geri al"
+    },
+    "errors": {
+      "type": "Bir işlem seçin.",
+      "warehouseRequired": "Bir depo seçin.",
+      "reasonRequired": "Bir neden girin.",
+      "variantRequired": "Bir ürün varyantı seçin.",
+      "quantity": "1 ile 500 arasında bir tam sayı girin.",
+      "batchRef": "En fazla 40 harf, rakam, nokta, tire veya alt çizgi kullanın."
+    },
+    "toasts": {
+      "moved": "{{count}} birim güncellendi.",
+      "received": "{{count}} birim kabul edildi."
+    },
+    "movement": {
+      "allOrNothing": "İşlem seçilen tüm birimlere uygulanır ya da hiçbirine uygulanmaz.",
+      "destination": "Hedef depo",
+      "reason": "Neden",
+      "problems": "Bu birimler değiştirilemiyor:",
+      "apply": "Uygula"
+    },
+    "stock": {
+      "title": "Stok Durumu",
+      "subtitle": "Depo, ürün ve duruma göre birimler.",
+      "count": "Birim",
+      "empty": {
+        "title": "Henüz stok yok",
+        "hint": "Burada görmek için bir depoya stok kabul edin."
+      }
+    },
+    "units": {
+      "title": "Birimler",
+      "subtitle": "Her fiziksel ürünün kendi QR kodu vardır.",
+      "scan": "Birim kodunu okutun veya yazın",
+      "scanPlaceholder": "Etiketi okutun veya kodu yazın",
+      "lookup": "Ara",
+      "notFound": "Bu kod için birim bulunamadı.",
+      "searchPlaceholder": "Birim kodu, genel kod veya SKU ile ara",
+      "status": "Durum",
+      "product": "Ürün",
+      "warehouse": "Depo",
+      "code": "Birim",
+      "publicCode": "Genel kod",
+      "batch": "Parti",
+      "received": "Kabul tarihi",
+      "history": "Geçmiş",
+      "selectPage": "Bu sayfadakilerin tümünü seç",
+      "selection": "Seçim",
+      "selected": "{{count}} seçildi",
+      "printLabels": "Etiketleri yazdır",
+      "clearSelection": "Temizle",
+      "mixedSelection": "Seçilen tüm birimlere uyan tek bir işlem yok.",
+      "empty": {
+        "title": "Birim bulunamadı",
+        "hint": "Farklı bir arama veya filtre deneyin."
+      }
+    },
+    "receive": {
+      "title": "Stok kabul",
+      "subtitle": "Bir sevkiyat için birimler oluşturun. Her birimin kendi kodu ve QR etiketi olur.",
+      "product": "Ürün varyantı",
+      "searchProduct": "Ürünleri ada veya SKU'ya göre arayın",
+      "change": "Değiştir",
+      "quantity": "Miktar",
+      "batchRef": "Parti referansı",
+      "batchHint": "İsteğe bağlı. Boş bırakırsanız otomatik oluşturulur.",
+      "submit": "Kabul et",
+      "doneTitle": "Stok kabul edildi",
+      "first": "İlk birim",
+      "last": "Son birim",
+      "openSheet": "QR sayfasını aç",
+      "again": "Daha fazla kabul et"
+    },
+    "movements": {
+      "title": "Hareketler",
+      "subtitle": "Her stok değişikliğinin kalıcı geçmişi.",
+      "filters": {
+        "type": "Tür",
+        "allTypes": "Tüm türler",
+        "from": "Başlangıç",
+        "to": "Bitiş"
+      },
+      "columns": {
+        "time": "Zaman",
+        "unit": "Birim",
+        "type": "Tür",
+        "change": "Değişiklik",
+        "reason": "Neden",
+        "actor": "Yapan"
+      },
+      "empty": {
+        "title": "Hareket bulunamadı",
+        "hint": "Daha geniş bir tarih aralığı veya daha az filtre deneyin."
+      }
+    },
+    "qr": {
+      "title": "QR etiketleri",
+      "back": "Birimlere dön",
+      "print": "Yazdır",
+      "count": "{{count}} etiket",
+      "help": "Yapışkanlı etiket sayfalarına yazdırın. Her etikette kod ve QR görünür.",
+      "noFilter": "Önce bir parti seçin veya birimleri işaretleyin."
+    }
+  },
+  "machines": {
+    "title": "Makineler",
+    "subtitle": "Satış makineleri, denetleyicileri, gözleri ve bağlantıları.",
+    "new": "Yeni makine",
+    "searchPlaceholder": "Kod veya ada göre ara",
+    "empty": {
+      "title": "Henüz makine yok",
+      "hint": "Bir makine oluşturun, sonra denetleyicisini, gözlerini ve eşlemesini ekleyin."
+    },
+    "columns": {
+      "code": "Kod",
+      "name": "Ad",
+      "location": "Konum",
+      "status": "Durum",
+      "connectivity": "Bağlantı",
+      "slots": "Gözler"
+    },
+    "filters": {
+      "allStatuses": "Tüm durumlar",
+      "allConnectivity": "Tüm bağlantılar",
+      "allLocations": "Tüm konumlar"
+    },
+    "status": {
+      "DRAFT": "Taslak",
+      "ACTIVE": "Aktif",
+      "MAINTENANCE": "Bakımda",
+      "RETIRED": "Emekli"
+    },
+    "connectivity": {
+      "UNKNOWN": "Bilinmiyor",
+      "ONLINE": "Çevrimiçi",
+      "OFFLINE": "Çevrimdışı"
+    },
+    "slotStatus": {
+      "AVAILABLE": "Uygun",
+      "FAULTED": "Arızalı",
+      "DISABLED": "Devre dışı"
+    },
+    "drawer": {
+      "createTitle": "Yeni makine",
+      "editTitle": "Makine {{code}}"
+    },
+    "fields": {
+      "code": "Kod",
+      "name": "Ad",
+      "location": "Konum",
+      "notes": "Notlar"
+    },
+    "hints": {
+      "code": "İki harf, tire ve 3 ila 6 rakam, örneğin EG-001. Bir kez seçilir, değişmez.",
+      "codeWithCountry": "{{prefix}} ile başlamalı ve 3 ila 6 rakam içermelidir. Bir kez seçilir, değişmez."
+    },
+    "errors": {
+      "codeFormat": "İki harf, tire ve 3 ila 6 rakam kullanın (EG-001)",
+      "codePrefix": "Kod, konumun ülke koduyla başlamalıdır",
+      "nameRequired": "Bir ad girin",
+      "locationRequired": "Bir konum seçin",
+      "reasonRequired": "Bir neden girin",
+      "deviceCode": "Harf, rakam, - veya _ kullanın (en çok 32 karakter)",
+      "countRange": "1 ile 200 arasında bir sayı girin",
+      "columnsRange": "1 ile 50 arasında bir sayı girin",
+      "deviceRequired": "Bir denetleyici seçin",
+      "channelRequired": "Bir çıkış kanalı girin",
+      "channelFormat": "Harf, rakam, - veya _ kullanın (en çok 32 karakter)",
+      "kindFormat": "Harfle başlayan 2 ila 32 harf, rakam veya _ kullanın",
+      "duplicateOutput": "Bu çıkış başka bir gözde kullanılıyor",
+      "positionPair": "Satır ve sütun birlikte doldurulmalı ya da ikisi de boş olmalı",
+      "positionRange": "Satır ve sütun 0 ile 999 arasında olmalı"
+    },
+    "toasts": {
+      "created": "Makine oluşturuldu",
+      "updated": "Makine güncellendi",
+      "deviceAdded": "Denetleyici eklendi",
+      "deviceUpdated": "Denetleyici güncellendi",
+      "slotsAdded": "Gözler eklendi",
+      "slotUpdated": "Göz güncellendi",
+      "sensorAdded": "Sensör eklendi",
+      "sensorUpdated": "Sensör güncellendi",
+      "mappingSaved": "Eşleme kaydedildi",
+      "mappingUnchanged": "Değişecek bir şey yok: eşleme aynı",
+      "commissioned": "Makine devreye alındı ve aktif",
+      "statusChanged": "Makine durumu değişti"
+    },
+    "reason": {
+      "label": "Neden"
+    },
+    "secret": {
+      "title": "{{code}} için gizli anahtar",
+      "warning": "Bu gizli anahtar yalnızca bir kez gösterilir ve geri alınamaz. Şimdi denetleyiciye kopyalayın. Kaybederseniz yenisini oluşturun.",
+      "copy": "Kopyala",
+      "deviceId": "Cihaz kimliği",
+      "secret": "Gizli anahtar",
+      "done": "Kopyaladım"
+    },
+    "devices": {
+      "title": "Denetleyiciler",
+      "help": "Her denetleyici sunucuya cihaz kimliği ve gizli anahtarıyla bağlanır.",
+      "empty": "Henüz denetleyici yok",
+      "secretIssued": "Gizli anahtar {{date}} tarihinde verildi",
+      "noSecret": "Henüz gizli anahtar yok",
+      "lastSeen": "Son görülme {{date}}",
+      "neverSeen": "Hiç bağlanmadı",
+      "rotate": "Anahtarı yenile",
+      "issue": "Anahtar ver",
+      "activate": "Etkinleştir",
+      "deactivate": "Devre dışı bırak",
+      "code": "Denetleyici kodu",
+      "add": "Denetleyici ekle",
+      "rotateTitle": "{{code}} anahtarı yenilensin mi?",
+      "rotateMessage": "Eski anahtar çalışmaz ve denetleyicinin bağlantısı yeni anahtarı kullanana kadar kesilir."
+    },
+    "slots": {
+      "title": "Gözler",
+      "add": "Göz ekle",
+      "addTitle": "Göz ekle",
+      "addHelp": "Numaralı gözler oluşturur (BOX-01, BOX-02 ...). Sütun verilirse ızgaraya yerleştirilir.",
+      "count": "Göz sayısı",
+      "columns": "Sütunlar",
+      "columnsHint": "İsteğe bağlı. Izgara konumu olmadan eklemek için boş bırakın.",
+      "addConfirm": "Ekle",
+      "editTitle": "Göz {{code}}",
+      "publicCode": "Genel kod",
+      "actuator": "Çıkış",
+      "unmapped": "Eşlenmedi",
+      "mapped": "Eşlendi",
+      "status": "Durum",
+      "row": "Satır",
+      "col": "Sütun",
+      "empty": "Henüz göz yok",
+      "emptyHint": "Kuruluma başlamak için göz ekleyin.",
+      "unplaced": "Izgarada değil",
+      "code": "Göz",
+      "position": "Konum"
+    },
+    "sensors": {
+      "title": "Sensörler",
+      "help": "Sensörler bir denetleyici kanalına bilgi verir. Bir sensör tek bir göze ya da tüm makineye ait olabilir.",
+      "empty": "Henüz sensör yok",
+      "machineLevel": "Tüm makine",
+      "device": "Denetleyici",
+      "slot": "Göz",
+      "kind": "Tür",
+      "channel": "Kanal",
+      "add": "Sensör ekle"
+    },
+    "mapping": {
+      "title": "Göz–çıkış eşlemesi",
+      "help": "Her gözü hangi denetleyici çıkışının açacağını seçin. Kaydetmek tüm eşlemeyi değiştirir ve geçmişi korur.",
+      "noSlots": "Önce göz ekleyin",
+      "slot": "Göz",
+      "device": "Denetleyici",
+      "output": "Çıkış",
+      "none": "Eşlenmedi",
+      "save": "Eşlemeyi kaydet",
+      "showHistory": "Geçmişi göster",
+      "hideHistory": "Geçmişi gizle",
+      "historyEmpty": "Henüz eşleme geçmişi yok",
+      "from": "Başlangıç",
+      "to": "Bitiş",
+      "current": "Güncel"
+    },
+    "events": {
+      "title": "Olaylar",
+      "empty": "Henüz olay yok",
+      "emptyHint": "Denetleyici ve sunucu olayları burada görünür.",
+      "time": "Zaman",
+      "type": "Olay",
+      "source": "Kaynak",
+      "command": "Komut",
+      "slot": "Göz",
+      "details": "Ayrıntılar",
+      "allTypes": "Tüm olaylar",
+      "allSources": "Tüm kaynaklar",
+      "types": {
+        "COMMAND_RECEIVED": "Komut alındı",
+        "RELEASE_STARTED": "Çıkış başladı",
+        "LOCK_RELEASED": "Kilit açıldı",
+        "PRODUCT_DETECTED_AT_CHUTE": "Ürün çıkış haznesinde",
+        "RELEASE_CONFIRMED": "Çıkış onaylandı",
+        "RELEASE_FAILED": "Çıkış başarısız",
+        "SENSOR_TIMEOUT": "Sensör zaman aşımı",
+        "ACTUATOR_ERROR": "Eyleyici hatası",
+        "DOOR_OPENED": "Kapı açıldı",
+        "POWER_RESTORED": "Elektrik geri geldi",
+        "MACHINE_ONLINE": "Makine çevrimiçi",
+        "MACHINE_OFFLINE": "Makine çevrimdışı"
+      },
+      "sources": {
+        "DEVICE": "Denetleyici",
+        "SERVER": "Sunucu"
+      }
+    },
+    "actions": {
+      "MAINTENANCE": "Bakıma al",
+      "ACTIVE": "Aktife döndür",
+      "RETIRED": "Emekliye ayır"
+    },
+    "statusDialog": {
+      "MAINTENANCE": {
+        "title": "{{code}} makinesini bakıma al",
+        "message": "Bakım sırasında makine satış yapmaz. Yapısı değiştirilebilir."
+      },
+      "ACTIVE": {
+        "title": "{{code}} makinesini aktife döndür",
+        "message": "Makine yeniden denetlenir: her göz aktif bir denetleyiciye eşlenmiş olmalıdır."
+      },
+      "RETIRED": {
+        "title": "{{code}} makinesini emekliye ayır",
+        "message": "Emekli makine kalıcı olarak dondurulur ve denetleyicilerinin bağlantısı kesilir. Bu geri alınamaz."
+      }
+    },
+    "commissioning": {
+      "title": "Kurulum listesi",
+      "help": "Yeni makine tamamlanana kadar taslak kalır. Devreye alma onu aktif yapar.",
+      "stepDevice": "En az bir denetleyici ekleyip etkinleştirin",
+      "stepSlots": "Göz ekleyin",
+      "stepMapping": "Her gözü bir denetleyici çıkışına eşleyin",
+      "stepSecret": "Her denetleyici için gizli anahtar verin",
+      "optional": "isteğe bağlı",
+      "run": "Makineyi devreye al",
+      "ready": "Devreye almaya hazır.",
+      "notReady": "Henüz hazır değil.",
+      "needsRight": "Kurulumu tamamlamak için devreye alma yetkisi gerekir."
+    },
+    "problems": {
+      "NO_ACTIVE_DEVICE": "Makinenin en az bir aktif denetleyicisi olmalı",
+      "NO_SLOTS": "Makinenin en az bir gözü olmalı",
+      "SLOT_UNMAPPED": "{{slot}} gözünün çıkışı yok",
+      "SLOT_MULTIPLE_ACTUATORS": "{{slot}} gözünün birden fazla aktif çıkışı var",
+      "ACTUATOR_DEVICE_INACTIVE": "{{slot}} gözü aktif olmayan bir denetleyiciye eşlenmiş"
+    },
+    "detail": {
+      "back": "Makinelere dön",
+      "labels": "QR etiketleri",
+      "tabsLabel": "Makine bölümleri",
+      "retiredLocked": "Emekli bir makine artık değiştirilemez.",
+      "structureLocked": "Makine aktifken yapı kilitlidir. Değiştirmek için bakıma alın.",
+      "tabs": {
+        "overview": "Genel",
+        "devices": "Denetleyiciler",
+        "slots": "Gözler",
+        "sensors": "Sensörler",
+        "mapping": "Eşleme",
+        "events": "Olaylar",
+        "contents": "Göz içerikleri"
+      }
+    },
+    "overview": {
+      "location": "Konum",
+      "country": "Ülke",
+      "publicCode": "Genel kod",
+      "commissionedAt": "Devreye alma",
+      "lastHeartbeat": "Son nabız",
+      "summary": "Gözlere kısa bakış",
+      "counts": {
+        "slots": "Gözler",
+        "available": "Uygun",
+        "faulted": "Arızalı",
+        "disabled": "Devre dışı",
+        "mapped": "Eşlenmiş",
+        "unmapped": "Eşlenmemiş"
+      }
+    },
+    "labels": {
+      "back": "Makineye dön",
+      "print": "Yazdır",
+      "title": "QR etiketleri",
+      "count": "{{count}} göz etiketi",
+      "help": "Makineyi veya bir gözü tanımlamak için okutun. Yapışkanlı kâğıda yazdırın.",
+      "machine": "Makine",
+      "slot": "Göz"
+    }
+  },
+  "refill": {
+    "title": "Dolum",
+    "subtitle": "Kim neyi nereye ve ne zaman yükledi: oturumlar, okutmalar ve reddedilenler.",
+    "filters": {
+      "allStatuses": "Tüm durumlar",
+      "allMachines": "Tüm makineler",
+      "from": "Başlangıç",
+      "to": "Bitiş"
+    },
+    "columns": {
+      "code": "Oturum",
+      "machine": "Makine",
+      "operator": "Operatör",
+      "status": "Durum",
+      "started": "Başladı",
+      "placed": "Yüklenen",
+      "rejected": "Reddedilen"
+    },
+    "status": {
+      "OPEN": "Açık",
+      "CLOSED": "Kapalı"
+    },
+    "empty": {
+      "title": "Dolum oturumu yok",
+      "hint": "Personel bir makineyi doldurmaya başlayınca oturumlar burada görünür."
+    },
+    "detail": {
+      "back": "Oturumlara dön",
+      "operator": "Operatör",
+      "started": "Başladı",
+      "closed": "Kapandı",
+      "note": "Not",
+      "summary": "Özet",
+      "rejections": "Okutmalar neden reddedildi",
+      "rejectionsNone": "Hiçbir şey reddedilmedi.",
+      "board": "Şu an gözler",
+      "boardHelp": "Bu makinenin her gözünde şu an ne olduğu; yalnızca bu oturumun yüklediği değil.",
+      "steps": "Adımlar",
+      "stepsEmpty": "Hiç birim okutulmadı.",
+      "scans": "Okutma kaydı",
+      "scansEmpty": "Henüz okutma yok."
+    },
+    "counts": {
+      "placed": "Yüklenen",
+      "cancelled": "İptal edilen",
+      "open": "Hâlâ açık",
+      "scans": "Okutma",
+      "rejected": "Reddedilen",
+      "mismatches": "Yanlış göz veya birim"
+    },
+    "itemStatus": {
+      "PENDING": "Bekliyor",
+      "TARGETED": "Göz seçildi",
+      "PLACED": "Yüklendi",
+      "CANCELLED": "İptal edildi"
+    },
+    "steps": {
+      "unit": "Birim",
+      "recommended": "Önerilen göz",
+      "target": "Göz",
+      "status": "Durum",
+      "time": "Zaman"
+    },
+    "scanKinds": {
+      "MACHINE": "Makine",
+      "UNIT": "Birim",
+      "SLOT": "Göz",
+      "CONFIRM": "Onay"
+    },
+    "result": {
+      "ACCEPTED": "Kabul edildi",
+      "REJECTED": "Reddedildi"
+    },
+    "scans": {
+      "time": "Zaman",
+      "kind": "Okutma",
+      "result": "Sonuç",
+      "reason": "Neden",
+      "unit": "Birim",
+      "slot": "Göz",
+      "code": "Okutulan kod"
+    },
+    "reasons": {
+      "MACHINE_UNKNOWN": "Makine bulunamadı",
+      "MACHINE_NOT_READY": "Makine şu an doldurulamaz",
+      "UNIT_UNKNOWN": "Birim bulunamadı",
+      "UNIT_WRONG_COUNTRY": "Birim başka bir ülkeye ait",
+      "UNIT_ALREADY_ASSIGNED": "Birim zaten bir gözde",
+      "UNIT_NOT_AVAILABLE": "Birim yüklenemez (hasarlı, kayıp, satılmış veya ayrılmış)",
+      "UNIT_IN_ANOTHER_SESSION": "Birim başka bir oturumda yükleniyor",
+      "NO_EMPTY_SLOT": "Boş göz kalmadı",
+      "SLOT_UNKNOWN": "Göz kodu değil",
+      "SLOT_OCCUPIED": "Göz zaten dolu",
+      "SLOT_NOT_AVAILABLE": "Göz arızalı veya devre dışı",
+      "SLOT_TAKEN_BY_OTHER": "Başka bir oturum bu gözü dolduruyor",
+      "SLOT_WRONG": "Önerilen göz değil",
+      "ITEM_STATE": "Adım doğru durumda değildi",
+      "SESSION_CLOSED": "Oturum zaten kapatılmıştı",
+      "CHANGED_MEANWHILE": "Yükleme sırasında birim veya göz değişti"
+    },
+    "slotState": {
+      "EMPTY": "Boş",
+      "OCCUPIED": "Dolu",
+      "TARGETED": "Dolduruluyor",
+      "FAULTY": "Arızalı",
+      "DISABLED": "Devre dışı"
+    },
+    "board": {
+      "legend": "Göz renkleri"
+    },
+    "verification": {
+      "DECLARED": "Personelce beyan edildi",
+      "GUIDED": "Yönlendirmeli",
+      "SENSED": "Sensörle doğrulandı"
+    },
+    "contents": {
+      "title": "Göz içerikleri",
+      "help": "Bu makinenin her gözüne yüklenenler.",
+      "helpUnload": "İçini görmek için bir göz seçin. Bir gözü boşaltıp birimi depoya iade edebilirsiniz.",
+      "summary": "{{total}} gözün {{occupied}} tanesi dolu.",
+      "unit": "Birim",
+      "loadedAt": "Yüklendi",
+      "verification": "Doğrulama",
+      "emptySlot": "Bu göz boş."
+    },
+    "unload": {
+      "action": "Gözü boşalt",
+      "title": "{{code}} gözünü boşalt",
+      "message": "{{unit}} {{product}} birimini gözden çıkarıp bir depoya iade edin. Bu, birimin geçmişine kaydedilir.",
+      "warehouse": "Depoya iade et",
+      "confirm": "Boşalt",
+      "toast": "Birim depoya iade edildi",
+      "errors": {
+        "warehouseRequired": "Bir depo seçin"
+      }
+    }
+  },
+  "refillApp": {
+    "title": "Dolum",
+    "online": "Çevrimiçi",
+    "offline": "Çevrimdışı",
+    "home": {
+      "title": "Dolum başlat",
+      "hint": "Başlamak için makinedeki QR kodunu okutun.",
+      "type": "Ya da makine kodunu yazın",
+      "open": "Açık oturumlarınız",
+      "openOffline": "Açık oturumlar için bağlantı gerekir.",
+      "noOpen": "Açık oturum yok.",
+      "continue": "Devam"
+    },
+    "scan": {
+      "camera": "Kamerayla okut",
+      "closeCamera": "Kamerayı kapat",
+      "type": "Ya da kodu yazın",
+      "send": "Gönder",
+      "starting": "Kamera başlatılıyor…",
+      "aim": "Kamerayı QR koduna doğrultun",
+      "denied": "Kamera erişimi reddedildi. Tarayıcı ayarlarından bu site için kameraya izin verin ya da kodu yazın.",
+      "unsupported": "Bu cihazda kullanılabilir kamera bulunamadı. Kodu yazın.",
+      "error": "Kamera başlatılamadı. Kodu yazın."
+    },
+    "session": {
+      "back": "Geri",
+      "offline": "Bağlantı yok. Gözleri görebilirsiniz ama bağlantı gelene kadar okutamazsınız.",
+      "lastKnown": "Bağlantı yok. Gözler bu telefonda en son görüldüğü gibi ({{time}}). Okutmak için bağlantı gerekir.",
+      "progress": "Bu dolumun ilerlemesi",
+      "emptySlots": "Boş gözler",
+      "slots": "Tüm gözler",
+      "close": "Dolumu bitir",
+      "closeTitle": "Bu dolum bitirilsin mi?",
+      "closeMessage": "Okuttuğunuz ama yerleştirmediğiniz birimler iptal edilir.",
+      "closeConfirm": "Dolumu bitir"
+    },
+    "stage": {
+      "unit": "Birim",
+      "cancel": "Bu birimi iptal et",
+      "scanUnit": {
+        "title": "Sıradaki birimi okutun",
+        "hint": "Yüklemek üzere olduğunuz birimin QR kodunu okutun."
+      },
+      "scanSlot": {
+        "title": "Şu göze gidin",
+        "hint": "Gözü açın, doğru göz olduğunu doğrulamak için üzerindeki QR kodunu okutun.",
+        "next": "Bu göz kullanılamıyor: sıradaki göz"
+      },
+      "confirm": {
+        "title": "Birimi şuraya koyun",
+        "hint": "Birim gözdeyken düğmeye dokunun.",
+        "done": "Tamam: gözde"
+      },
+      "closed": {
+        "title": "Dolum bitti",
+        "back": "Yenisini başlat"
+      }
+    },
+    "banner": {
+      "network": "Bağlantı yok. Bu onaylanmadı. Tekrar deneyin.",
+      "retry": "Tekrar dene",
+      "nextSlot": "Sıradaki gözü kullan",
+      "dismiss": "Kapat",
+      "other": "Bir şeyler ters gitti. Tekrar deneyin."
+    },
+    "toasts": {
+      "loaded": "{{unit}}, {{slot}} gözüne yüklendi",
+      "cancelled": "Birim iptal edildi",
+      "closed": "Dolum bitti"
+    }
+  },
+  "store": {
+    "loadError": "Bu sayfa yüklenemedi. Lütfen tekrar deneyin.",
+    "available": "Stokta: {{count}}",
+    "soldOut": "Şu anda mevcut değil",
+    "nav": {
+      "label": "Mağaza bölümleri",
+      "products": "Ürünler",
+      "machines": "Makineler",
+      "account": "Profil",
+      "tabs": "Mağaza sekmeleri"
+    },
+    "country": {
+      "label": "Ülke"
+    },
+    "home": {
+      "title": "El yapımı Murano cam, hazır olduğunuzda",
+      "subtitle": "Her parça el işçiliğidir. Telefonunuzdan satın alın, {{country}} içindeki bir Hedix makinesinden teslim alın.",
+      "searchPlaceholder": "Ürün ara",
+      "categories": "Kategoriler",
+      "allCategories": "Tümü",
+      "empty": "Aramanızla eşleşen ürün yok.",
+      "emptyHint": "Başka bir kelime veya kategori deneyin.",
+      "count": "Ürün: {{count}}"
+    },
+    "product": {
+      "from": "Başlangıç",
+      "back": "Mağazaya dön",
+      "options": "Seçenekler",
+      "where": "Nerede bulunur",
+      "whereEmpty": "Şu anda hiçbir makinede yok.",
+      "notInCountry": "Bu ürün {{country}} ülkesinde satılmıyor."
+    },
+    "machines": {
+      "title": "Makineler",
+      "subtitle": "{{country}} ülkesindeki Hedix makineleri",
+      "online": "Çevrimiçi",
+      "offline": "Çevrimdışı",
+      "inside": "İçindeki ürünler: {{count}}",
+      "empty": "{{country}} ülkesinde henüz makine yok."
+    },
+    "machine": {
+      "online": "Makine çevrimiçi",
+      "offline": "Makine çevrimdışı",
+      "offlineNotice": "Bu makine çevrimdışı, bu yüzden şu anda ondan satın alamazsınız.",
+      "pausedNotice": "Bu makineden satın alma şu anda duraklatıldı.",
+      "empty": "Bu makinede şu anda mevcut ürün yok.",
+      "explore": "Tüm ürünleri ve makineleri keşfedin",
+      "notFound": "Bu makineyi bulamadık.",
+      "buy": "Satın al",
+      "buyItem": "{{name}} satın al"
+    },
+    "checkout": {
+      "title": "Ödeme",
+      "back": "Makineye dön",
+      "summary": "Ürününüz",
+      "pickupAt": "Teslim alma yeri: {{location}}",
+      "email": "E-posta",
+      "emailHint": "Makbuzunuzu ve sipariş bağlantınızı buraya göndeririz. Hesap gerekmez.",
+      "emailInvalid": "Geçerli bir e-posta adresi girin.",
+      "holdNote": "Siz ödeme yaparken bu ürünü birkaç dakika sizin için ayırırız.",
+      "submit": "Ödemeye geç",
+      "gone": "Bu ürün artık bu makinede yok.",
+      "errors": {
+        "SOLD_OUT": "Üzgünüz, bu ürün bu makinede az önce tükendi.",
+        "MACHINE_UNAVAILABLE": "Bu makine şu anda sipariş almıyor. Daha sonra tekrar deneyin.",
+        "NOT_FOR_SALE": "Bu ürün bu makinede satılmıyor.",
+        "HOLD_EXPIRED": "Ödeme başlamadan rezervasyon süresi doldu. Lütfen tekrar deneyin.",
+        "NOT_FOUND": "Bu makineyi veya ürünü bulamadık.",
+        "PAYMENT_START_FAILED": "Ödeme başlatılamadı, ücret alınmadı. Lütfen tekrar deneyin.",
+        "PICKUP_TOO_SOON": "Bu teslim alma zamanı çok yakın. Daha sonraki bir saat seçin ya da şimdi satın alın.",
+        "PICKUP_TOO_FAR": "Bu teslim alma zamanı çok ileri. 7 gün içinde bir saat seçin.",
+        "PICKUP_INVALID": "Geçerli bir teslim alma zamanı seçin.",
+        "WALLET_CODE_INVALID": "Kod yanlış veya süresi dolmuş. Yeni bir kod isteyin.",
+        "WALLET_INSUFFICIENT": "Krediniz bu fiyatı karşılamıyor.",
+        "PROMO_INVALID": "Bu kod geçerli değil.",
+        "PROMO_NOT_APPLICABLE": "Bu kod bu ürün veya makine için geçerli değil.",
+        "PROMO_USED_UP": "Bu kodun kullanım hakkı doldu.",
+        "PROMO_ALREADY_USED": "Bu kodu zaten kullandınız.",
+        "TOO_MANY_HOLDS": "Ödenmemiş siparişleriniz var. Önce onları ödeyin veya birkaç dakika sürelerinin dolmasını bekleyin."
+      }
+    },
+    "order": {
+      "progress": "Sipariş durumu",
+      "steps": {
+        "reserved": "Ayrıldı",
+        "paid": "Ödendi",
+        "ready": "Teslime hazır"
+      },
+      "title": {
+        "HOLD_ACTIVE": "Ürününüz ayrıldı",
+        "PAYMENT_PENDING": "Ödemeniz bekleniyor",
+        "PAID": "Ödeme alındı",
+        "READY_FOR_PICKUP": "Teslime hazır",
+        "PAYMENT_FAILED": "Ödeme başarısız",
+        "HOLD_EXPIRED": "Rezervasyon süresi doldu",
+        "REVIEW_REQUIRED": "Ödemenizi kontrol ediyoruz",
+        "REFUND_PENDING": "Paranız iade edilecek",
+        "other": "Siparişiniz",
+        "RELEASING": "Kutunuz açılıyor",
+        "FULFILLED": "Teslim alındı",
+        "RELEASE_FAILED": "Kutu açılmadı",
+        "REFUNDED": "Kredinize iade edildi"
+      },
+      "text": {
+        "HOLD_ACTIVE": "Bu ürünü kaybetmemek için süre dolmadan ödeyin.",
+        "PAYMENT_PENDING": "Süre dolmadan ödemeyi tamamlayın. Bu sayfa kendiliğinden güncellenir.",
+        "PAID": "Teşekkürler. Kutunuzu hazırlıyoruz.",
+        "READY_FOR_PICKUP": "Ürününüz {{location}} konumunda {{box}} numaralı kutuda sizi bekliyor. Makinenin önündeyken size gönderdiğimiz e-postadaki KUTUYU AÇ düğmesine basın.",
+        "PAYMENT_FAILED": "Ödeme gerçekleşmedi ve ücret alınmadı. Ürün yeniden satışta; makine sayfasından tekrar deneyebilirsiniz.",
+        "HOLD_EXPIRED": "Ödeme süresi doldu ve ürün serbest bırakıldı. Makine sayfasından yeniden başlayabilirsiniz.",
+        "REVIEW_REQUIRED": "Aldığımız ödemenin ekibimiz tarafından kısaca kontrol edilmesi gerekiyor. Size e-postayla ulaşacağız.",
+        "REFUND_PENDING": "Ödemeniz rezervasyon bittikten sonra geldi, bu yüzden iade edeceğiz. Bir şey yapmanıza gerek yok.",
+        "other": "Bir değişiklik olduğunda size e-posta göndeririz.",
+        "RELEASING": "{{location}} konumunda {{box}} numaralı kutu açılıyor.",
+        "FULFILLED": "Ürününüzü teslim aldınız. Hedix kullandığınız için teşekkürler.",
+        "RELEASE_FAILED": "{{box}} numaralı kutu açılamadı. Ekibimiz size e-postayla ulaşacak.",
+        "RESERVED": "Ürününüz {{location}} konumunda {{box}} numaralı kutuda ayrıldı. Teslim alma saatinde size gönderdiğimiz e-postadaki KUTUYU AÇ düğmesine basın.",
+        "REFUNDED": "Hedix kredinize {{amount}} eklendi. Bir dahaki sefere aynı e-posta ile kullanın.",
+        "REFUNDED_EXPIRED": "Zamanında teslim almadığınız için rezervasyon iptal edildi ve Hedix kredinize {{amount}} eklendi."
+      },
+      "holdLeft": "Ödeme için kalan süre:",
+      "holdEnding": "Süre doldu. Siparişiniz kontrol ediliyor…",
+      "payNow": "Şimdi öde",
+      "summary": "Sipariş özeti",
+      "machine": "Makine",
+      "box": "Kutu",
+      "email": "E-posta",
+      "backToMachine": "Makineye dön",
+      "noToken": "Siparişinizi e-postanızdaki bağlantıdan açın.",
+      "noTokenHint": "Gizliliğiniz için bir sipariş yalnızca özel bağlantısıyla açılabilir.",
+      "notFound": "Bu sipariş açılamadı."
+    },
+    "pay": {
+      "title": "Test ödemesi",
+      "testNotice": "Bu bir test ödeme sayfasıdır. Gerçek para çekilmez.",
+      "pay": "Öde",
+      "fail": "Başarısız yap",
+      "sent": "Tamam. Sonucu görmek için siparişinizi e-postanızdaki bağlantıdan açın.",
+      "backToOrder": "Siparişe dön",
+      "unavailable": "Bu test ödeme sayfası kullanılamıyor."
+    },
+    "pickup": {
+      "progress": "Açılma durumu",
+      "where": "Kutunuz",
+      "open": "KUTUYU AÇ",
+      "openNote": "Yalnızca makinenin önündeyken basın. Kutu hemen açılır.",
+      "noToken": "Bu sayfayı e-postanızdaki KUTUYU AÇ düğmesinden açın.",
+      "notFound": "Bu teslim alma bağlantısı artık geçerli değil.",
+      "steps": {
+        "sent": "Makineye gönderildi",
+        "received": "Makine aldı",
+        "opened": "Kilit açıldı",
+        "done": "Ürün alındı"
+      },
+      "title": {
+        "READY_FOR_PICKUP": "Ürününüz hazır",
+        "RELEASING": "Kutunuz açılıyor…",
+        "FULFILLED": "Ürününüzün keyfini çıkarın",
+        "RELEASE_FAILED": "Kutu açılmadı",
+        "REVIEW_REQUIRED": "Makineyi kontrol ediyoruz",
+        "other": "Teslim alma",
+        "REFUNDED": "Rezervasyon iptal edildi",
+        "RESERVED": "Ürününüz ayrıldı"
+      },
+      "text": {
+        "READY_FOR_PICKUP": "Makineye gidin ve {{box}} numaralı kutuyu bulun. Sonra KUTUYU AÇ düğmesine basın.",
+        "RELEASING": "{{box}} numaralı kutu açılıyor. Bu sayfayı açık tutun.",
+        "FULFILLED": "{{box}} numaralı kutu açıldı ve ürününüz alındı. Hedix kullandığınız için teşekkürler.",
+        "RELEASE_FAILED": "{{box}} numaralı kutu açılamadı. Ekibimize bildirildi, size e-postayla ulaşacağız.",
+        "REVIEW_REQUIRED": "{{box}} numaralı kutunun açıldığını doğrulayamadık. Ekibimiz kontrol edip size e-postayla ulaşacak. Lütfen tekrar basmayın.",
+        "other": "Bu sipariş teslim alınamaz. Ayrıntılar için e-postanıza bakın.",
+        "REFUNDED": "Bu sipariş Hedix kredinize iade edildi.",
+        "RESERVED": "Teslim alma saatinizde makineye gelin ve {{box}} numaralı kutuyu bulun. KUTUYU AÇ yalnızca o zaman çalışır."
+      },
+      "blockers": {
+        "NOT_READY": "Bu sipariş teslim almaya hazır değil.",
+        "ALLOCATION_INVALID": "Kutunuzla ilgili bir sorun var. Ekibimiz size ulaşacak.",
+        "MACHINE_UNAVAILABLE": "Makine şu anda bağlı değil. Bir dakika sonra tekrar deneyin.",
+        "SLOT_NOT_READY": "Kutunuz şu anda hizmet dışı. Ekibimiz size ulaşacak.",
+        "NO_OUTPUT": "Kutunuz şu anda uzaktan açılamıyor. Ekibimiz size ulaşacak.",
+        "other": "Kutu şu anda açılamıyor. Bir dakika sonra tekrar deneyin.",
+        "TOO_EARLY": "Henüz teslim alma saatiniz gelmedi. Gösterilen saatte tekrar gelin.",
+        "WINDOW_CLOSED": "Teslim alma süreniz doldu. Ücretiniz Hedix kredinize eklenecek."
+      }
+    },
+    "reserve": {
+      "when": "Ne zaman istiyorsunuz?",
+      "now": "Şimdi",
+      "later": "Sonrası için ayırt",
+      "time": "Teslim alma zamanı",
+      "hint": "Makinenin yerel saati ({{zone}}). Bu saatten itibaren teslim almak için {{grace}} dakikanız var.",
+      "window": "Teslim alma zamanı"
+    },
+    "wallet": {
+      "use": "Hedix kredimi kullan",
+      "title": "Hedix kredisi",
+      "sendHelp": "Kredinizi göstermek için e-postanıza 6 haneli bir kod göndeririz.",
+      "send": "Bana kod gönder",
+      "code": "E-postadaki kod",
+      "codeHelp": "Kod 10 dakika geçerlidir.",
+      "check": "Kontrol et",
+      "balance": "Krediniz:",
+      "covers": "Krediniz bu fiyatı karşılıyor. Kart gerekmez.",
+      "notEnough": "Krediniz fiyatın tamamını karşılamıyor, bu yüzden kartla ödeyeceksiniz.",
+      "again": "Başka kod kullan",
+      "payNote": "Fiyat hemen kredinizden düşülür.",
+      "submit": "Kredimle öde"
+    },
+    "promo": {
+      "label": "Promosyon kodu",
+      "apply": "Uygula",
+      "remove": "Kaldır",
+      "applied": "{{code}} kodu uygulandı",
+      "listPrice": "İndirimsiz fiyat",
+      "sale": "İndirim",
+      "codeLine": "Kod {{code}}"
+    },
+    "box": {
+      "label": "Kutu {{code}}"
+    },
+    "account": {
+      "title": "Profil",
+      "language": "Dil",
+      "signInTitle": "Siparişleriniz ve krediniz",
+      "signInHelp": "Ödemede kullandığınız e-postayı girin. Size 6 haneli bir kod göndeririz: şifre gerekmez.",
+      "email": "E-posta",
+      "sendCode": "Kod gönder",
+      "codeSent": "{{email}} için Hedix siparişi varsa kod yolda. 10 dakika geçerlidir.",
+      "code": "6 haneli kod",
+      "signIn": "Giriş yap",
+      "otherEmail": "Başka e-posta kullan",
+      "badCode": "Kod yanlış veya süresi dolmuş. Yeni kod isteyin.",
+      "signedInAs": "Giriş yapıldı",
+      "signOut": "Çıkış yap",
+      "credit": "Hedix kredisi",
+      "noCredit": "Henüz kredi yok.",
+      "orders": "Siparişleriniz",
+      "noOrders": "Henüz sipariş yok."
+    },
+    "announce": "Her Hedix makinesinden teslim alın · Güvenli ödeme",
+    "footer": "El yapımı Murano cam takılar"
+  },
+  "orders": {
+    "title": "Siparişler",
+    "subtitle": "Mağazadan gelen müşteri siparişleri.",
+    "searchPlaceholder": "Sipariş kodu veya müşteri e-postası",
+    "columns": {
+      "code": "Sipariş",
+      "status": "Durum",
+      "product": "Ürün",
+      "total": "Toplam",
+      "customer": "Müşteri",
+      "machine": "Makine",
+      "created": "Oluşturulma",
+      "pickup": "Teslim"
+    },
+    "filters": {
+      "allStatuses": "Tüm durumlar",
+      "country": "Ülke",
+      "allCountries": "Tüm ülkeler",
+      "from": "Başlangıç",
+      "to": "Bitiş",
+      "kind": "Tür",
+      "allKinds": "Tüm türler"
+    },
+    "empty": {
+      "title": "Henüz sipariş yok",
+      "hint": "Müşteriler bir makineden satın aldığında siparişler burada görünür."
+    },
+    "status": {
+      "HOLD_ACTIVE": "Ayrıldı",
+      "PAYMENT_PENDING": "Ödeme bekleniyor",
+      "PAID": "Ödendi",
+      "READY_FOR_PICKUP": "Teslime hazır",
+      "RELEASING": "Açılıyor",
+      "FULFILLED": "Tamamlandı",
+      "HOLD_EXPIRED": "Rezervasyon doldu",
+      "PAYMENT_FAILED": "Ödeme başarısız",
+      "RELEASE_FAILED": "Açma başarısız",
+      "REVIEW_REQUIRED": "İnceleme gerekli",
+      "REFUND_PENDING": "İade bekliyor",
+      "REFUNDED": "İade edildi"
+    },
+    "paymentStatus": {
+      "PENDING": "Bekliyor",
+      "CAPTURED": "Tahsil edildi",
+      "FAILED": "Başarısız",
+      "CANCELLED": "İptal edildi"
+    },
+    "detail": {
+      "back": "Siparişlere dön",
+      "customer": "Müşteri",
+      "machine": "Makine",
+      "created": "Oluşturulma",
+      "paid": "Ödeme",
+      "holdUntil": "Rezervasyon bitişi",
+      "language": "Dil",
+      "items": "Ürünler",
+      "payments": "Ödemeler",
+      "timeline": "Geçmiş",
+      "none": "Henüz bir şey yok.",
+      "release": "Kutu açma",
+      "reservation": "Rezervasyon",
+      "refund": "İade"
+    },
+    "items": {
+      "product": "Ürün",
+      "sku": "SKU",
+      "box": "Makine / kutu",
+      "price": "Fiyat",
+      "hold": "Rezervasyon",
+      "holding": "Birim ayrılmış",
+      "released": "Serbest bırakıldı {{when}}",
+      "discounted": "önceki {{list}} ({{names}})"
+    },
+    "payments": {
+      "provider": "Sağlayıcı",
+      "reference": "Referans",
+      "status": "Durum",
+      "amount": "Tutar",
+      "created": "Oluşturulma",
+      "captured": "Tahsil"
+    },
+    "events": {
+      "HOLD_CREATED": "Ürün ayrıldı",
+      "PAYMENT_STARTED": "Ödeme başladı",
+      "PAYMENT_CAPTURED": "Ödeme tahsil edildi",
+      "READY_FOR_PICKUP": "Teslime hazır",
+      "PAYMENT_MISMATCH": "Ödeme tutarı eşleşmedi",
+      "LATE_PAYMENT": "Ödeme geç geldi",
+      "HOLD_EXPIRED": "Rezervasyon doldu",
+      "PAYMENT_FAILED": "Ödeme başarısız",
+      "RELEASE_REQUESTED": "KUTUYU AÇ basıldı",
+      "RELEASE_CONFIRMED": "Makine açmayı onayladı",
+      "RELEASE_FAILED": "Açma başarısız",
+      "RELEASE_UNKNOWN": "Açma sonucu bilinmiyor",
+      "RELEASE_NOT_DELIVERED": "Komut makineye ulaşmadı",
+      "REVIEW_RESOLVED": "Ekip tarafından sonuçlandırıldı",
+      "RESERVATION_EXPIRED": "Rezervasyon süresi doldu",
+      "REFUNDED_TO_WALLET": "Cüzdana iade edildi"
+    },
+    "commands": {
+      "command": "Komut",
+      "status": "Durum",
+      "lastEvent": "Son olay",
+      "sent": "Gönderildi",
+      "completed": "Bitti"
+    },
+    "commandStatus": {
+      "PENDING": "Bekliyor",
+      "SENT": "Gönderildi",
+      "RECEIVED": "Alındı",
+      "CONFIRMED": "Onaylandı",
+      "FAILED": "Başarısız",
+      "UNKNOWN": "Bilinmiyor"
+    },
+    "review": {
+      "title": "Açma işlemini sonuçlandır",
+      "help": "Önce makineyi kontrol edin. Sonra gerçekte ne olduğunu kaydedin.",
+      "FULFILLED": "Müşteri ürünü aldı",
+      "READY_FOR_PICKUP": "Ürün hâlâ kutuda",
+      "save": "Kararı kaydet",
+      "confirm": {
+        "FULFILLED": "Sipariş tamamlanır ve birim satıldı olarak işaretlenir.",
+        "READY_FOR_PICKUP": "Müşteri KUTUYU AÇ düğmesine yeniden basabilir. Bunu yalnızca ürün hâlâ kutudaysa seçin.",
+        "REFUND_PENDING": "Sipariş cüzdana iade bekler. Bunu yalnızca ürün hâlâ kutudaysa seçin."
+      },
+      "REFUND_PENDING": "Müşteri almadı: iade et"
+    },
+    "kind": {
+      "instant": "Hemen",
+      "reservation": "Rezervasyon"
+    },
+    "reservationStatus": {
+      "PAYMENT_PENDING": "Ödeme bekleniyor",
+      "RESERVED": "Ayrıldı",
+      "PICKUP_AVAILABLE": "Teslim açık",
+      "FULFILLED": "Teslim alındı",
+      "EXPIRED": "Süresi doldu",
+      "REFUND_PENDING": "İade bekliyor",
+      "REFUNDED_TO_WALLET": "Cüzdana iade edildi",
+      "REVIEW_REQUIRED": "İnceleme gerekli",
+      "CANCELLED": "İptal edildi"
+    },
+    "refund": {
+      "title": "İade",
+      "help": "Bu sipariş iade bekliyor. Tutar sipariş para biriminde müşterinin cüzdanına eklenir.",
+      "action": "Cüzdana iade et",
+      "confirm": "Tutarın tamamı müşterinin cüzdanına eklenir. Bu geri alınamaz.",
+      "method": {
+        "WALLET": "Cüzdan"
+      },
+      "reason": {
+        "RESERVATION_EXPIRED": "Rezervasyon süresi doldu",
+        "STAFF_REFUND": "Ekip tarafından iade edildi"
+      }
+    }
+  },
+  "wallets": {
+    "title": "Cüzdanlar",
+    "subtitle": "Para birimine göre müşteri kredisi. Yalnızca iadelerden gelir.",
+    "searchPlaceholder": "Müşteri e-postası",
+    "columns": {
+      "customer": "Müşteri",
+      "balance": "Bakiye",
+      "updated": "Son değişiklik"
+    },
+    "empty": {
+      "title": "Henüz cüzdan yok",
+      "hint": "Bir müşteri kredi aldığında cüzdan görünür."
+    },
+    "back": "Cüzdanlara dön",
+    "ledger": {
+      "title": "Hareketler",
+      "time": "Zaman",
+      "kind": "Tür",
+      "amount": "Tutar",
+      "after": "Sonraki bakiye",
+      "order": "Sipariş",
+      "note": "Not"
+    },
+    "kind": {
+      "REFUND_CREDIT": "İade kredisi",
+      "PURCHASE_DEBIT": "Satın alma"
+    }
+  },
+  "operations": {
+    "title": "Operasyon Merkezi",
+    "subtitle": "Makineleriniz ve siparişleriniz için canlı uyarılar.",
+    "updated": "Canlı uyarılar. {{time}} güncellendi, her 30 saniyede yenilenir.",
+    "allClear": "Her şey yolunda: şu anda dikkat gerektiren bir şey yok.",
+    "never": "hiç",
+    "lastHeartbeat": "Son sinyal: {{time}}",
+    "windowEnds": "Pencere {{time}} kapanır",
+    "paidAt": "{{time}} ödendi",
+    "showing": "{{total}} içinden en eski {{shown}} gösteriliyor",
+    "severity": {
+      "critical": "Kritik",
+      "warning": "Uyarı",
+      "info": "Bilgi"
+    },
+    "groups": {
+      "machinesOffline": "Çevrimdışı makineler",
+      "slotsFaulted": "Arızalı kutular",
+      "releaseFailed": "Açma başarısız",
+      "reviewRequired": "Açma sonucu bilinmiyor",
+      "refundPending": "Bekleyen iadeler",
+      "paidNotDispensed": "Ödendi, teslim edilmedi",
+      "reservationsExpiring": "Süresi dolan rezervasyonlar"
+    },
+    "hints": {
+      "machinesOffline": "Bağlı olmayan aktif makineler. Müşteriler bunlardan satın alamaz.",
+      "slotsFaulted": "Aktif makinelerde arızalı olarak işaretlenen kutular.",
+      "releaseFailed": "Kutu açılmadı. Yeniden denemek veya iade için siparişi açın.",
+      "reviewRequired": "Kutunun açılıp açılmadığı bilinmiyor. Makineyi kontrol edip sonucu kaydedin.",
+      "refundPending": "Finansın cüzdana iade etmesi bekleniyor.",
+      "paidNotDispensed": "Bir süre önce ödenmiş ama kutusu hiç açılmamış anlık siparişler.",
+      "reservationsExpiring": "Teslim pencereleri yakında kapanıyor, ürün hâlâ kutuda."
+    }
+  },
+  "reports": {
+    "title": "Raporlar",
+    "subtitle": "Ödenmiş siparişlerden satışlar, para birimi başına.",
+    "groupByLabel": "Gruplama",
+    "groupBy": {
+      "day": "Gün (UTC)",
+      "country": "Ülke",
+      "machine": "Makine",
+      "product": "Ürün"
+    },
+    "columns": {
+      "orders": "Siparişler",
+      "gross": "Satışlar"
+    },
+    "summary": {
+      "gross": "Satışlar ({{currency}})",
+      "orders": "Ödenmiş siparişler",
+      "refunded": "İade ({{count}})",
+      "net": "Net"
+    },
+    "badRange": "Başlangıç tarihi bitiş tarihinden önce veya ona eşit olmalı.",
+    "empty": {
+      "title": "Bu aralıkta satış yok",
+      "hint": "Daha geniş bir tarih aralığı veya başka bir ülke deneyin."
+    },
+    "export": {
+      "button": "CSV dışa aktar",
+      "tooLarge": "Dışa aktarmak için çok fazla sipariş var. Tarihleri veya filtreleri daraltın."
+    }
+  },
+  "promotions": {
+    "title": "Promosyonlar",
+    "subtitle": "Otomatik indirimler ve promosyon kodları, ülke bazında.",
+    "new": "Yeni promosyon",
+    "searchPlaceholder": "Ad veya kod",
+    "allKinds": "Tüm türler",
+    "everything": "Tümü",
+    "products": "{{count}} ürün",
+    "machines": "{{count}} makine",
+    "usedNote": "{{count}} kez kullanıldı: kod ve indirim artık değiştirilemez.",
+    "columns": {
+      "name": "Ad",
+      "kind": "Tür / kod",
+      "value": "İndirim",
+      "country": "Ülke",
+      "appliesTo": "Kapsam",
+      "dates": "Tarihler",
+      "used": "Kullanım",
+      "state": "Durum"
+    },
+    "kind": {
+      "AUTOMATIC": "Otomatik indirim",
+      "CODE": "Kod"
+    },
+    "kindHint": {
+      "AUTOMATIC": "Gösterilen fiyatı herkes için düşürür. Yalnızca en büyük indirim geçerlidir.",
+      "CODE": "Müşteri kodu ödemede girer. Varsa indirimden sonra uygulanır."
+    },
+    "type": {
+      "PERCENT": "Yüzde indirim",
+      "FIXED": "Tutar indirimi"
+    },
+    "state": {
+      "live": "Yayında",
+      "scheduled": "Planlandı",
+      "ended": "Bitti",
+      "off": "Kapalı"
+    },
+    "fields": {
+      "name": "Ad",
+      "kind": "Tür",
+      "country": "Ülke",
+      "code": "Kod",
+      "type": "İndirim türü",
+      "percent": "Yüzde",
+      "amount": "Tutar",
+      "startsAt": "Başlangıç",
+      "endsAt": "Bitiş",
+      "maxUses": "Toplam kullanım",
+      "oncePerCustomer": "Müşteri e-postası başına bir kez",
+      "products": "Ürünler",
+      "machines": "Makineler",
+      "isActive": "Aktif"
+    },
+    "hints": {
+      "maxUses": "Boş bırakılırsa sınır yok.",
+      "all": "Hepsini kapsamak için hiçbirini seçmeyin."
+    },
+    "drawer": {
+      "createTitle": "Yeni promosyon",
+      "editTitle": "Promosyonu düzenle"
+    },
+    "toasts": {
+      "created": "Promosyon oluşturuldu.",
+      "saved": "Promosyon kaydedildi."
+    },
+    "empty": {
+      "title": "Henüz promosyon yok",
+      "hint": "Otomatik bir indirim veya kod oluşturun."
+    },
+    "errors": {
+      "nameRequired": "Bir ad girin.",
+      "countryRequired": "Bir ülke seçin.",
+      "code": "3 ile 32 arası harf, rakam veya -.",
+      "percent": "1 ile 100 arası tam sayı.",
+      "amount": "Sıfırdan büyük bir tutar girin.",
+      "dates": "Bitiş başlangıçtan sonra olmalı.",
+      "maxUses": "1 veya daha büyük tam sayı.",
+      "PROMO_CODE_TAKEN": "Bu kodu başka bir promosyon kullanıyor.",
+      "PROMOTION_IN_USE": "Bu promosyon kullanıldı: indirimi değiştirmek için yenisini oluşturun."
+    }
+  },
+  "notifications": {
+    "title": "Bildirimler",
+    "subtitle": "Müşteri e-postalarının metni, dil bazında. Tasarım aynı kalır.",
+    "templateLabel": "E-posta",
+    "languageLabel": "Dil",
+    "templates": {
+      "order_confirmation": "Sipariş onayı",
+      "wallet_code": "Kredi kodu",
+      "wallet_credit": "Kredi eklendi"
+    },
+    "languages": {
+      "en": "İngilizce",
+      "ar": "Arapça",
+      "tr": "Türkçe"
+    },
+    "fields": {
+      "subject": "Konu",
+      "hello": "Selamlama",
+      "item": "Etiket: ürün",
+      "machine": "Etiket: makine",
+      "box": "Etiket: kutu",
+      "total": "Etiket: toplam",
+      "pickupWindow": "Etiket: teslim alma zamanı",
+      "openBox": "KUTUYU AÇ düğmesi",
+      "openBoxNote": "Düğme altındaki not",
+      "cta": "Sipariş bağlantı metni",
+      "note": "Kapanış notu",
+      "body": "Mesaj",
+      "reasonExpired": "Neden: rezervasyon alınmadı",
+      "reasonOther": "Neden: iade"
+    },
+    "placeholders": "Kullanılabilir: {{list}}",
+    "preview": "Önizleme",
+    "subject": "Konu",
+    "reset": "Varsayılana dön",
+    "saved": "E-posta metni kaydedildi."
+  },
+  "dashboard": {
+    "refresh": "Yenile",
+    "updated": "güncellendi {{when}}",
+    "nothing": "Rolünüz için henüz gösterilecek bir şey yok.",
+    "sales24h": "Satışlar · son 24 saat",
+    "sales24hIn": "Satışlar · son 24 saat · {{currency}}",
+    "noSales": "Bu dönemde henüz satış yok.",
+    "ordersVsPrev": "{{count}} sipariş · önceki 24 saatte {{prev}}",
+    "machinesOnline": "Çevrimiçi makineler",
+    "offline": "{{count}} çevrimdışı",
+    "slotFill": "Ortalama kutu doluluğu",
+    "unitsInSlots": "{{slots}} kutudan {{filled}} dolu",
+    "pendingReservations": "Bekleyen rezervasyonlar",
+    "releaseFailed": "Başarısız teslimler · 24 saat",
+    "reviewRequired": "{{count}} inceleme bekliyor",
+    "refundsPending": "Bekleyen iadeler",
+    "unitsInWarehouse": "Depodaki ürünler",
+    "unitsBreakdown": "{{slot}} makinede · {{sold}} satıldı · {{damaged}} hasarlı",
+    "refillOpen": "Açık dolum oturumları",
+    "refillDone": "24 saatte {{count}} tamamlandı",
+    "ordersChart": "Siparişler · son 14 gün",
+    "ordersNotMoney": "Tutar değil sipariş sayısı: para birimleri toplanmaz",
+    "alerts": "Operasyon merkezi",
+    "openOperations": "Aç",
+    "allClear": "Her şey yolunda: ilgilenilecek bir şey yok.",
+    "topMachines": "En çok satan makineler · 30 gün",
+    "topProducts": "En çok satan ürünler · adet · 30 gün",
+    "openReports": "Raporlar",
+    "fleet": "Makine filosu",
+    "allMachines": "Tümü ({{count}})",
+    "recentOrders": "Son siparişler",
+    "allOrders": "Tüm siparişler"
+  },
+  "pricing": {
+    "title": "Ürünler ve fiyatlar",
+    "subtitle": "Ülke bazında katalog, fiyat ve maliyetler; tüm değişiklik geçmişiyle.",
+    "tabs": {
+      "products": "Ürünler",
+      "pricing": "Fiyatlandırma",
+      "changes": "Fiyat değişiklikleri"
+    },
+    "market": "Pazar",
+    "counts": "{{all}} üründen {{priced}} fiyatlı · {{below}} maliyetin altında",
+    "noMarkets": "Size açık para birimli ülke yok.",
+    "unpriced": "Fiyat yok",
+    "selectPage": "Bu sayfayı seç",
+    "searchPlaceholder": "Ürün, SKU veya kod ara",
+    "columns": {
+      "product": "Ürün",
+      "category": "Kategori",
+      "cost": "Maliyet",
+      "price": "Fiyat",
+      "margin": "Marj",
+      "status": "Durum"
+    },
+    "filters": {
+      "anyPrice": "Tüm fiyatlar",
+      "priced": "Fiyatlı",
+      "unpriced": "Fiyatsız",
+      "belowCost": "Yalnızca maliyetin altında"
+    },
+    "empty": {
+      "title": "Eşleşen ürün yok",
+      "hint": "Filtreleri değiştirin veya önce ürün ekleyin."
+    },
+    "bulk": {
+      "title": "Fiyatları değiştir",
+      "field": "Değiştirilecek",
+      "mode": "Nasıl",
+      "value": "Değer",
+      "preview": "Değişiklikleri önizle",
+      "selected": "{{count}} seçili ürün",
+      "filtered": "Filtreye uyan {{count}} ürünün tümü",
+      "selectedButton": "Seçilenleri değiştir ({{count}})",
+      "filteredButton": "Tüm sonuçları değiştir ({{count}})",
+      "modes": {
+        "set": "Değere ayarla ({{currency}})",
+        "percent": "% artır veya azalt",
+        "amount": "Tutarla artır veya azalt ({{currency}})"
+      },
+      "hints": {
+        "set": "Örnek: 125.50",
+        "percent": "Örnek: 10 veya -5.5",
+        "amount": "Örnek: 5 veya -2.50"
+      }
+    },
+    "edit": {
+      "title": "Fiyatı düzenle",
+      "priceRequired": "Sıfırdan büyük bir fiyat girin",
+      "invalid": "Geçersiz tutar",
+      "costHint": "Bir birimin size maliyeti; bilinmiyorsa boş bırakın"
+    },
+    "import": {
+      "title": "Fiyatları içe aktar",
+      "button": "CSV içe aktar"
+    },
+    "review": {
+      "changes": "değişecek",
+      "unchanged": "değişmeyen",
+      "skipped": "atlanan",
+      "skip": {
+        "NO_PRICE": "{{count}} fiyatsız (önce fiyat belirleyin)",
+        "NO_COST": "{{count}} maliyetsiz",
+        "INVALID": "{{count}} sıfır veya negatif olurdu"
+      },
+      "line": "Satır {{line}}:",
+      "error": {
+        "Unknown SKU": "bilinmeyen SKU",
+        "Same SKU twice": "aynı SKU iki kez",
+        "Invalid price": "geçersiz fiyat",
+        "Invalid cost": "geçersiz maliyet"
+      },
+      "more": "ve {{count}} tane daha",
+      "belowCost": "{{count}} fiyat maliyetin altında olacak. Anlıyorum ve kaydetmek istiyorum.",
+      "apply": "{{count}} değişikliği uygula",
+      "stale": "Bu önizlemeden sonra fiyatlar değişti. Kapatıp yeniden önizleyin.",
+      "saved": "{{count}} fiyat kaydedildi"
+    },
+    "changes": {
+      "when": "Zaman",
+      "source": "Kaynak",
+      "who": "Yapan",
+      "empty": "Henüz fiyat değişikliği yok",
+      "sources": {
+        "manual": "Tekil düzenleme",
+        "bulk": "Toplu değişiklik",
+        "import": "CSV içe aktarma"
+      }
+    }
+  },
+  "finance": {
+    "title": "Finans",
+    "subtitle": "Ülke ve para birimi bazında kâr, maliyet, nakit akışı ve bakiyeler.",
+    "market": "Pazar",
+    "month": "Ay",
+    "noMixing": "Her para birimi ayrı; asla toplanmaz.",
+    "noPrevious": "önceki ay yok",
+    "vsPrevious": "önceki aya göre",
+    "from": "Başlangıç",
+    "to": "Bitiş",
+    "tabs": {
+      "dashboard": "Gösterge paneli",
+      "pnl": "Kâr ve zarar",
+      "expenses": "Giderler",
+      "cashflow": "Nakit akışı ve bakiyeler",
+      "settings": "Ayarlar"
+    },
+    "lines": {
+      "grossSales": "Brüt satışlar",
+      "discounts": "İndirimler",
+      "sales": "Satışlar",
+      "refunds": "İadeler (cüzdana)",
+      "netSales": "Net satışlar",
+      "cogs": "Satılan malın maliyeti",
+      "fees": "Kart komisyonları",
+      "grossProfit": "Brüt kâr",
+      "opex": "İşletme giderleri",
+      "netProfit": "Net kâr",
+      "margin": "Net marj",
+      "orders": "Siparişler",
+      "breakEven": "Başa baş sipariş sayısı"
+    },
+    "cash": {
+      "cardIn": "Kart ödemeleri girişi",
+      "feesOut": "Kart komisyonları",
+      "expensesOut": "Ödenen giderler",
+      "net": "Net nakit",
+      "walletSpent": "Cüzdandan ödenen (yeni nakit yok)",
+      "walletCredited": "Cüzdanlara eklenen",
+      "walletNote": "Cüzdan satırları bilgi içindir: müşteri kredisidir, nakit değildir."
+    },
+    "categories": {
+      "RENT": "Kira / lokasyon ücreti",
+      "PARTNER_SHARE": "Partner gelir payı",
+      "STAFF": "Personel",
+      "MAINTENANCE": "Bakım",
+      "LOGISTICS": "Lojistik",
+      "MARKETING": "Pazarlama",
+      "SOFTWARE": "Yazılım",
+      "OTHER": "Diğer"
+    },
+    "kinds": {
+      "FIXED": "Tekrarlayan",
+      "ONCE": "Tek seferlik"
+    },
+    "kindHints": {
+      "FIXED": "Her dönemin başında ödenir ve dönemin aylarına eşit dağıtılır.",
+      "ONCE": "Başlangıç ayında bir kez ödenir ve aşağıdaki ay sayısına dağıtılır."
+    },
+    "statuses": {
+      "CONFIRMED": "Onaylı",
+      "CANCELLED": "İptal"
+    },
+    "dashboard": {
+      "trend": "Net satışlar ve net kâr · 6 ay",
+      "expenses": "Kategoriye göre işletme giderleri (önceki ay)",
+      "perOrder": "Sipariş başına {{amount}} brüt kâr",
+      "noBreakEven": "Henüz sipariş başına kâr yok",
+      "toGo": "Başa baş için {{count}} sipariş daha",
+      "passed": "Başa baş noktasına ulaşıldı",
+      "noExpenses": "Kayıtlı gider yok."
+    },
+    "notices": {
+      "noCost": "Satılan {{count}} ürünün maliyeti kayıtlı değil; bu yüzden mal maliyeti düşük görünüyor.",
+      "estimatedFees": "{{count}} kart komisyonu mevcut orandan tahmin edildi."
+    },
+    "balances": {
+      "wallet": "Müşterilere borçlu cüzdan kredisi",
+      "holders": "Kredisi olan {{count}} müşteri",
+      "refunds": "Bekleyen iadeler",
+      "orders": "{{count}} sipariş",
+      "stock": "Maliyetle stok",
+      "units": "Depo ve makinelerde {{count}} ürün",
+      "noCost": "{{count}} maliyetsiz"
+    },
+    "pnl": {
+      "line": "Kalem",
+      "total": "Toplam"
+    },
+    "expenses": {
+      "name": "Ad",
+      "category": "Kategori",
+      "kind": "Tür",
+      "cycle": "Tekrar (ay)",
+      "spread": "Dağıtım (ay)",
+      "start": "Başlangıç ayı",
+      "end": "Bitiş ayı (isteğe bağlı)",
+      "amount": "Tutar",
+      "payee": "Ödenen",
+      "receipt": "Fiş referansı",
+      "note": "Not",
+      "status": "Durum",
+      "period": "Dönem",
+      "share": "{{month}} payı",
+      "every": "Her {{count}} ayda",
+      "onceOver": "Bir kez, {{count}} aya",
+      "cancel": "İptal et",
+      "new": "Yeni gider",
+      "edit": "Gideri düzenle",
+      "saved": "Gider kaydedildi",
+      "search": "Ad veya ödenen ara",
+      "allCategories": "Tüm kategoriler",
+      "onlyMonth": "Yalnızca {{month}}",
+      "empty": "Gider yok",
+      "amountRequired": "Sıfırdan büyük bir tutar girin"
+    },
+    "fees": {
+      "title": "Kart komisyon oranları",
+      "hint": "Her kart ödemesinde tahsil anında saklanır; sağlayıcı fiyatlarını değiştirince güncelleyin.",
+      "percent": "Yüzde",
+      "fixed": "Ödeme başına sabit",
+      "saved": "Komisyon oranı kaydedildi",
+      "invalid": "Yüzde 0-20 ve geçerli bir tutar"
+    },
+    "locks": {
+      "title": "Kapatılan aylar",
+      "hint": "Kapatılan ayda gider eklenemez, değiştirilemez veya iptal edilemez.",
+      "month": "Kapatılacak ay",
+      "lock": "Ayı kapat",
+      "unlock": "Yeniden aç",
+      "locked": "Ay kapatıldı",
+      "unlocked": "Ay yeniden açıldı",
+      "none": "Kapatılan ay yok",
+      "closed": "Ay kapalı",
+      "open": "Ay açık",
+      "blocked": "Bu ay kapalı. Önce Finans ayarlarından yeniden açın."
+    }
+  },
+  "profile": {
+    "open": "Profilim",
+    "title": "Profilim",
+    "subtitle": "Hesabınız ve bu panelin size nasıl görüneceği.",
+    "email": "E-posta",
+    "role": "Rol",
+    "access": "Veri erişimi",
+    "permissions": "Yetkiler",
+    "language": "Dil",
+    "details": "Bilgileriniz",
+    "fullName": "Ad soyad",
+    "save": "Kaydet",
+    "saved": "Kaydedildi.",
+    "password": "Şifre değiştir",
+    "currentPassword": "Mevcut şifre",
+    "newPassword": "Yeni şifre",
+    "confirmPassword": "Yeni şifreyi tekrar girin",
+    "passwordMismatch": "Yeni şifreler aynı değil.",
+    "passwordHint": "En az 12 karakter. Değişiklikten sonra yeniden giriş yapacaksınız.",
+    "changePassword": "Şifreyi değiştir"
+  }
+}
