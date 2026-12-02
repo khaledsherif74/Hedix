@@ -5,8 +5,8 @@
   "outputDirectory": "dist",
   "regions": ["fra1"],
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://HEDIX_API_HOST/api/:path*" },
-    { "source": "/media/:path*", "destination": "https://HEDIX_API_HOST/media/:path*" },
+    { "source": "/api/:path*", "destination": "https://hedix.runasp.net/api/:path*" },
+    { "source": "/media/:path*", "destination": "https://hedix.runasp.net/media/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
