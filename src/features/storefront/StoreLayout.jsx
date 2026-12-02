@@ -9,7 +9,6 @@ import { useListStoreCountriesQuery } from './storeApi';
 import { StoreContext } from './storeContext';
 import { chooseCountry, loadStoredCountry, saveStoredCountry } from './storeCountry';
 
-// Pages a shopper reaches from a machine QR or an email link: keep them free of shopping chrome.
 const FOCUSED = ['/m/', '/orders/', '/pay/', '/pickup'];
 
 const SECTIONS = [

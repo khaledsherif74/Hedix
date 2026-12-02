@@ -1,6 +1,5 @@
 import { useTranslation } from 'react-i18next';
 
-// Collection tabs (10a): underlined like the Shopier store; still toggle buttons for filtering.
 const tab = (on) =>
   `-mb-px min-h-11 whitespace-nowrap border-b-2 px-1 text-sm font-semibold focus:outline-none focus-visible:ring-2 focus-visible:ring-brand/50 ${
     on ? 'border-ink text-ink' : 'border-transparent text-subtle hover:text-ink'

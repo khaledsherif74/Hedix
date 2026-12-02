@@ -70,7 +70,7 @@ describe('OverviewPage', () => {
     answer({ generatedAt: '2026-12-01T09:00:00Z', sales });
     renderWithProviders(<OverviewPage />, { preloadedState: authedState(['reports:read']) });
     expect(screen.getByText('Sales · last 24 h · EGP')).toBeInTheDocument();
-    expect(screen.getAllByText('EGP 660.00')).toHaveLength(2); // KPI tile and top machine
+    expect(screen.getAllByText('EGP 660.00')).toHaveLength(2);
     expect(screen.getByText('3 orders · 1 the 24 h before')).toBeInTheDocument();
     expect(screen.getByText('Top machines · 30 days')).toBeInTheDocument();
     expect(screen.getByText('Power bank (SKU1)')).toBeInTheDocument();

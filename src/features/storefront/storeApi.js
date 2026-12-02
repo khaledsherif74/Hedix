@@ -79,7 +79,6 @@ export const storeApi = createApi({
       query: (body) => ({ url: '/promo/check', method: 'POST', body }),
       transformResponse: unwrap,
     }),
-    // Phase 10e: shopper profile (session token from an emailed code)
     requestAccountCode: build.mutation({
       query: (body) => ({ url: '/account/code', method: 'POST', body }),
       transformResponse: unwrap,

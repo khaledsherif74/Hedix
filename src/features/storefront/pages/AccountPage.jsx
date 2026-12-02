@@ -31,7 +31,6 @@ function LanguagePanel({ token }) {
       <h2 id="lang-title" className="mb-3 text-base font-bold text-ink">
         {t('store.account.language')}
       </h2>
-      {/* emails follow the language too when the shopper is signed in */}
       <LanguageChoice
         labelledBy="lang-title"
         onChange={(code) => token && update({ token, locale: code })}
@@ -40,7 +39,6 @@ function LanguagePanel({ token }) {
   );
 }
 
-// 10a: the country choice moved here from the store navbar, next to the language.
 function CountryPanel() {
   const { t } = useTranslation();
   const { country, countries, setCountry } = useStore();
@@ -160,7 +158,6 @@ function Profile({ token, onSignedOut }) {
   const { data, error, isLoading } = useGetAccountQuery(token);
   const [openOrder] = useOpenAccountOrderMutation();
   const [signOut] = useSignOutAccountMutation();
-  // the session expired or was ended elsewhere: back to the sign-in form
   useEffect(() => {
     if (error) onSignedOut();
   }, [error, onSignedOut]);

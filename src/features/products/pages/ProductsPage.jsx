@@ -168,7 +168,6 @@ function ProductList() {
   );
 }
 
-// Phase 10c: Products & pricing in one page (replaces Price Books).
 export default function ProductsPage() {
   const { t } = useTranslation();
   const canPrices = useCan('pricebooks:read');

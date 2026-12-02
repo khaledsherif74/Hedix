@@ -1,7 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { LANGUAGES } from '../i18n';
 
-// Phase 10e: the language picker of the profile pages (shopper and staff); replaces the navbar select.
 export default function LanguageChoice({ labelledBy, onChange }) {
   const { i18n } = useTranslation();
   return (

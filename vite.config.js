@@ -10,7 +10,6 @@ export default defineConfig({
       '/media': { target: 'http://localhost:4000', changeOrigin: false },
     },
   },
-  // `vite preview` of a build talks to the local backend the same way
   preview: {
     proxy: {
       '/api': { target: 'http://localhost:4000', changeOrigin: false },

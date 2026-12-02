@@ -70,7 +70,6 @@ function PasswordPanel() {
       currentPassword: values.currentPassword,
       newPassword: values.newPassword,
     });
-    // on success the session ends and the app goes to the sign-in page
     if (res.error) return setError(errorMessage(t, getApiError(res.error)));
     return null;
   };
@@ -116,7 +115,6 @@ function PasswordPanel() {
   );
 }
 
-// Phase 10e: the staff member's own page; the language choice moved here from the top bar.
 export default function ProfilePage() {
   const { t } = useTranslation();
   const user = useSelector(selectUser);

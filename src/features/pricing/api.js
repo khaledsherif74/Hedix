@@ -2,7 +2,6 @@ import { baseApi } from '../../app/api';
 
 const unwrap = (res) => res.data;
 
-// Phase 10c: Products & pricing (replaces Price Books).
 export const pricingApi = baseApi.injectEndpoints({
   endpoints: (build) => ({
     getPricing: build.query({

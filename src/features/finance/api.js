@@ -2,7 +2,6 @@ import { baseApi } from '../../app/api';
 
 const unwrap = (res) => res.data;
 
-// Phase 10d: finance.
 export const financeApi = baseApi.injectEndpoints({
   endpoints: (build) => ({
     getFinanceDashboard: build.query({

@@ -47,7 +47,6 @@ describe('Atlas consistency (features)', () => {
     expect(offenders((t) => t.includes('role="tablist"'))).toEqual([]);
   });
 
-  // Phase 10e: the shopper storefront has its own flat, bordered style (store-theme); Atlas is admin.
   it('cards that draw a border and white surface also carry the Atlas shadow', () => {
     expect(
       offenders(

@@ -4,7 +4,6 @@ import { formatDateTime } from './format';
 
 describe('zoned time', () => {
   it('reads a wall-clock time in the machine time zone', () => {
-    // Cairo is UTC+2 in winter, Istanbul UTC+3, Beirut UTC+2 in winter
     expect(zonedToUtc('2026-12-01T14:30', 'Africa/Cairo').toISOString()).toBe(
       '2026-12-01T12:30:00.000Z',
     );

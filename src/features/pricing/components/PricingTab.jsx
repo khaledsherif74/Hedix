@@ -191,7 +191,7 @@ export default function PricingTab() {
   const [sort, setSort] = useState({ by: 'product', dir: 'asc' });
   const [page, setPage] = useState(1);
   const [selected, setSelected] = useState(new Set());
-  const [panel, setPanel] = useState(null); // {kind, target|row, result, source}
+  const [panel, setPanel] = useState(null);
   const fileRef = useRef(null);
   const [importPreview, { isLoading: importing }] = usePreviewPricingImportMutation();
 

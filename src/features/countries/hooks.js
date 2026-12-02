@@ -14,7 +14,6 @@ export function useCountryOptions() {
   }, [data, isLoading]);
 }
 
-// A market = a country and one of its currencies (pricing and finance work per market).
 export function useMarkets() {
   const countries = useCountryOptions();
   return useMemo(

@@ -1,4 +1,3 @@
-// Phase 10e: the shopper's session token (sign-in with an emailed code), kept on this phone only.
 const KEY = 'hedix.customer';
 
 export function loadCustomerToken() {

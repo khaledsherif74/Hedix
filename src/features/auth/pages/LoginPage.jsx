@@ -20,7 +20,6 @@ export default function LoginPage() {
   const [formError, setFormError] = useState('');
 
   if (status === 'loading') return <Splash />;
-  // 10a (owner): a sign-in always lands on the overview; /admin sends refill-only staff to /refill.
   if (status === 'authenticated') return <Navigate to="/admin" replace />;
 
   const onChange = (e) => setValues((v) => ({ ...v, [e.target.name]: e.target.value }));

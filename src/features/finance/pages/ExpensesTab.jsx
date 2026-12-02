@@ -216,7 +216,7 @@ export default function ExpensesTab({ market, month }) {
   const [status, setStatus] = useState('CONFIRMED');
   const [onlyMonth, setOnlyMonth] = useState(true);
   const [page, setPage] = useState(1);
-  const [editing, setEditing] = useState(null); // null | 'new' | expense
+  const [editing, setEditing] = useState(null);
   const [update] = useUpdateExpenseMutation();
   const { data, error, isLoading, isFetching, refetch } = useListExpensesQuery({
     countryId: market.countryId,

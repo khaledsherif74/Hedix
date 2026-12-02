@@ -123,7 +123,6 @@ export const routes = [
                 path: 'products/:id',
                 element: guarded('products:read', <ProductDetailPage />),
               },
-              // Phase 10c: Price Books became the Pricing tab of Products.
               {
                 path: 'price-books/*',
                 element: <Navigate to="/admin/products?tab=pricing" replace />,

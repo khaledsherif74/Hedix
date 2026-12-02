@@ -66,13 +66,13 @@ vi.mock('../../countries/hooks', () => ({
 describe('FinancePage dashboard', () => {
   it('shows the month figures, the change vs last month, notices and balances', () => {
     renderWithProviders(<FinancePage />, { preloadedState: authedState(['finance:read']) });
-    expect(screen.getByText('EGP 1,900.00')).toBeInTheDocument(); // net sales
+    expect(screen.getByText('EGP 1,900.00')).toBeInTheDocument();
     expect(screen.getByText('+90.0% vs previous month')).toBeInTheDocument();
-    expect(screen.getByText('EGP 340.00')).toBeInTheDocument(); // net profit
+    expect(screen.getByText('EGP 340.00')).toBeInTheDocument();
     expect(screen.getByText('Net margin 17.9%')).toBeInTheDocument();
-    expect(screen.getByText('Break-even reached')).toBeInTheDocument(); // 10 orders >= 6
+    expect(screen.getByText('Break-even reached')).toBeInTheDocument();
     expect(screen.getByText(/2 sold item\(s\) have no cost recorded/)).toBeInTheDocument();
-    expect(screen.getByText('EGP 126.00')).toBeInTheDocument(); // wallet credit owed
+    expect(screen.getByText('EGP 126.00')).toBeInTheDocument();
     expect(screen.getByRole('tab', { name: 'Profit & loss' })).toBeInTheDocument();
   });
 });

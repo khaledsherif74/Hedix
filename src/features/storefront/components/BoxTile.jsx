@@ -1,7 +1,5 @@
 import { useTranslation } from 'react-i18next';
 
-// Phase 10e: the storefront's signature element. The box the shopper opens, drawn as a locker door:
-// lacquered green, vents at the top, the number in brass, a handle at the side.
 export default function BoxTile({ code, size = 'lg', caption }) {
   const { t } = useTranslation();
   const big = size === 'lg';

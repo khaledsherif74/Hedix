@@ -40,7 +40,6 @@ export const authApi = baseApi.injectEndpoints({
         }
       },
     }),
-    // The server ends every session of this user, so sign in again with the new password.
     changePassword: build.mutation({
       query: (body) => ({ url: '/auth/change-password', method: 'POST', body }),
       async onQueryStarted(_arg, { dispatch, queryFulfilled }) {

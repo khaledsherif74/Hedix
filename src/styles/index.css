@@ -24,8 +24,6 @@
   color-scheme: light;
 }
 
-/* Phase 10a: the Hedix Shopier identity (navy ink, the logo's chestnut brown) is in :root for
-   admin and store alike; the storefront only swaps to a white page. */
 .store-theme {
   --c-canvas: 255 255 255;
   --c-surface-2: 244 243 241;

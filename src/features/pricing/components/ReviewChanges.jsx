@@ -10,8 +10,6 @@ import { useApplyPricingMutation } from '../api';
 const SHOWN = 25;
 const toWire = (v) => (v === null || v === undefined ? null : String(v));
 
-// Preview -> acknowledge -> apply. The server re-checks every old value (STALE_PREVIEW) and the
-// below-cost acknowledgement.
 export default function ReviewChanges({ market, result, source, onDone, onBack }) {
   const { t } = useTranslation();
   const dispatch = useDispatch();

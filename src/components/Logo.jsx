@@ -1,4 +1,3 @@
-// Hedix mark (10a): the Shopier store's round logo — a disc split by a cross with a four-point star.
 export default function Logo({ size = 26, withName = false, name = 'Hedix', nameClassName = '' }) {
   return (
     <span className="inline-flex items-center gap-2 text-brand">
