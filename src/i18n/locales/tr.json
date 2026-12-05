@@ -280,7 +280,7 @@
       "scopes": "Ülkeler ve konumlar",
       "addScope": "Kapsam ekle",
       "globalAccess": "Bu rol tüm ülkelere erişebilir.",
-      "passwordHint": "En az 12 karakter.",
+      "passwordHint": "En az 8 karakter.",
       "selfNote": "Kendi rolünüzü, durumunuzu veya kapsamınızı değiştiremezsiniz.",
       "resetTitle": "Şifreyi sıfırla",
       "resetHint": "Yeni bir şifre belirler ve kullanıcının tüm oturumlarını kapatır.",
@@ -2169,7 +2169,7 @@
     "newPassword": "Yeni şifre",
     "confirmPassword": "Yeni şifreyi tekrar girin",
     "passwordMismatch": "Yeni şifreler aynı değil.",
-    "passwordHint": "En az 12 karakter. Değişiklikten sonra yeniden giriş yapacaksınız.",
+    "passwordHint": "En az 8 karakter. Değişiklikten sonra yeniden giriş yapacaksınız.",
     "changePassword": "Şifreyi değiştir"
   }
 }

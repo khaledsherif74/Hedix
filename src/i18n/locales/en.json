@@ -280,7 +280,7 @@
       "scopes": "Countries and locations",
       "addScope": "Add scope",
       "globalAccess": "This role has access to all countries.",
-      "passwordHint": "At least 12 characters.",
+      "passwordHint": "At least 8 characters.",
       "selfNote": "You cannot change your own role, status or scope.",
       "resetTitle": "Reset password",
       "resetHint": "Sets a new password and signs the user out everywhere.",
@@ -305,7 +305,7 @@
     "errors": {
       "emailFormat": "Enter a valid email address.",
       "nameRequired": "Enter a name.",
-      "passwordShort": "Use at least 12 characters.",
+      "passwordShort": "Use at least 8 characters.",
       "passwordLong": "Password is too long (72 bytes maximum).",
       "roleRequired": "Choose a role.",
       "scopeRequired": "Add at least one country or location.",
@@ -2169,7 +2169,7 @@
     "newPassword": "New password",
     "confirmPassword": "Repeat the new password",
     "passwordMismatch": "The two new passwords are not the same.",
-    "passwordHint": "At least 12 characters. You will sign in again after the change.",
+    "passwordHint": "At least 8 characters. You will sign in again after the change.",
     "changePassword": "Change password"
   }
 }
